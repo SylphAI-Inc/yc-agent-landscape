@@ -1,0 +1,821 @@
+name,batch,one_liner,website,slug,industries,tags,team_size,regions,all_locations,status,stage,long_description,agent_score,agent_category
+GodHands,Fall 2026,Deterministic Computer Use Infra for AI Agents,https://godhands.dev,godhands,B2B,Robotic Process Automation; Workflow Automation; AI,2,United States of America; America / Canada; Remote; Fully Remote,"San Francisco, CA, USA; Remote",Active,Early,"GodHands is a deterministic computer use layer that enables AI agents to reliably operate across browser and desktop apps. 
+
+We make real-world workflows even on legacy or non-API systems more deterministic and predictable, without completely relying on fragile vision-based approaches. By leveraging our infrastructure, your agent can seamlessly operate across new or internal enterprise applications without requiring custom integrations or per-app handling.",6.0,Agent Infrastructure
+AgentPhone,Spring 2026,Phone Numbers for AI Agents,https://agentphone.ai/,agentphone,B2B; Infrastructure,,2,Unspecified,,Active,Early,"The $2T global telecom industry was built for humans. Agents can't act in the real world today because without a phone number, they lack identity. AgentPhone gives every AI agent its own phone number to reach people and businesses through messages and calls.",4.0,Other / Uncategorized
+Allowance,Spring 2026,The spend control layer for AI agents,https://useallowance.com/,allowance,Fintech; Payments,,1,Unspecified,,Active,Early,"Allowance lets AI agents make purchases on a user’s behalf without ever exposing your real card number.
+
+Users approve purchases directly from their iPhone with customizable controls like spending limits, merchant restrictions, and expiration windows. Once approved, Allowance generates scoped, one-time payment credentials designed specifically for that transaction.
+
+This enables AI agents to safely complete tasks like shopping, ordering food, booking reservations, or purchasing tickets while keeping humans in control of every payment.",4.0,Agent Infrastructure
+Amboras,Spring 2026,AI Native Shopify,https://amboras.com,amboras,B2B,,3,Remote; Partly Remote,,Active,Early,"Amboras puts your entire e-commerce on autopilot. It builds your store, continuously optimizes it, reads your analytics, and learns what converts - all autonomously. No developers. No agencies. No guessing. Today it sells to humans. Tomorrow it sells to AI agents.
+",4.0,Agent Building Platforms
+Andco,Spring 2026,Agents that build personal injury cases,http://www.useandco.com,andco,B2B; Legal,,3,Unspecified,,Active,Early,"Our agents retrieve and synthesize all the records law firms need to start a personal injury case. We get police reports, open insurance claims, and retrieve all the medical records and bills needed to build a case.",2.0,Agent Building Platforms
+Ara,Spring 2026,The Autonomous software engineer,https://ara.so,ara,B2B; Productivity,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Ara (YC P26) is the self-driving engineer for software teams. It watches work in progress, suggests the next step, and executes tasks through non-invasive computer use, background agents, memory, and reusable skills. Ara turns coding into a closed loop: suggest, act, learn, improve.",3.0,Agent Infrastructure
+Archer,Spring 2026, AI-powered gifting for customer acquisition and retention,https://archermoney.com/,archer,B2B; Marketing,,4,Remote; Partly Remote,,Active,Early,"Archer is the agentic commerce platform for customer acquisition and retention.
+
+We help companies deploy AI agents that can automatically purchase, personalize, and deliver physical gifts on behalf of their business. Instead of manually coordinating rewards, swag, meals, experiences, and gifts, companies can give agents budgets, goals, and instructions, allowing them to take action automatically when important business events occur.
+
+Today, businesses use Archer to automate corporate gifting across outbound sales, customer onboarding, referrals, partnerships, customer success, and employee milestones. A prospect books a meeting. A customer completes onboarding. A partner generates a referral. An agent understands the context, selects an appropriate gift, purchases it, and handles fulfillment automatically.
+
+What makes Archer different is that companies no longer need to manage gifting campaigns manually. Agents continuously monitor what is happening across a business and execute personalized physical experiences at the right moment for the right person.
+
+We believe corporate gifting is just the beginning. As AI agents become increasingly capable of understanding business context through CRMs, product data, Slack, Linear, Notion, and other systems, they will become active participants in how companies build relationships, acquire customers, retain users, and grow revenue.
+
+For decades, businesses have relied on software to track relationships. We believe the next generation of businesses will rely on AI agents to strengthen them.",7.0,Agent Building Platforms
+Arctic Health,Spring 2026,AI-native credentialing and contracting for healthcare,https://arctic.health,arctic-health,Healthcare; Healthcare Services,,4,Unspecified,,Active,Early,"Arctic Health is building AI-native credentialing and contracting for healthcare organizations. We automate the full workflow, from establishing payer contracts to enrolling each provider. We collect and validate organization and provider data according to each state and payer’s requirements, and submit on the organization's behalf. We then monitor status and compliance on an ongoing basis.
+
+Tools on the market today either perform small pieces of the workflow or price out small and mid-sized organizations. We handle the process end-to-end regardless of organization type or size. Our browser automations enable AI agents to submit and monitor across hundreds of payer portals, and our system is trained by experienced industry experts who handle every edge case.
+
+Healthcare organizations get one simple platform. We handle the rest. ",5.0,AI-Native Vertical Software
+Arden,Spring 2026,AI-native internal audit firm,https://ardentech.ai/,arden,B2B; Finance and Accounting,,2,Unspecified,,Active,Early,"Arden is the AI-native platform for internal audit and SOX teams.
+
+We build AI agents that automatically pull evidence from your stack, test controls end-to-end, and produce audit-ready workpapers in minutes instead of weeks.
+
+Internal audit is a massive but underserved market. Every public company in the US is required to do SOX testing, yet teams still run it through spreadsheets and screenshots. Arden is the engine that does this work.",5.0,Agent Building Platforms
+Ardent,Spring 2026,Database sandboxes for Agents,https://tryardent.com,ardent,B2B; Infrastructure,,2,Unspecified,,Active,Early,Clone any postgres DB regardless of size in 6s so agents can test their work,2.0,Other / Uncategorized
+Arga Labs,Spring 2026,Real-world sandboxes to test agents and agent-facing software,https://www.argalabs.com/,arga-labs,B2B,,3,Unspecified,,Active,Early,"We build environments to test your app and agents against the real world.
+
+Deploy your code/agent into a sandbox that runs against replicas of external services (Stripe, Slack, Google Drive, etc.). Twins support the same APIs, MCP tool calls & SDKs as the real software, and you can spin up thousands of instances in parallel and seed them using natural language. Run real workflows, surface edge cases, and observe how your code/agents actually behave before hitting production.",2.0,Agent Building Platforms
+Armature,Spring 2026,"Armature builds, monitors and optimizes products' Agent Experience.",https://armature.tech,armature,"B2B; Engineering, Product and Design",,3,Remote; Partly Remote,,Active,Early,"Armature helps companies monitor, analyze, and optimize how AI agents experience their products.
+
+What we do today:
+- Automated testing: We run complex sessions against your MCPs/CLIs across all major harnesses and models to catch broken workflows before your users do.
+- AX analytics & benchmarking: No more black boxes. We trace agent sessions to show you exactly what the model ""thought"", what context it missed, and why it failed. We measure your AX against competitors to ensure you remain the preferred platform for agents to use.
+- Auto-remediation: Our MCP lets your internal coding agents plug into Armature to autonomously fix your product's AX based on our run data.
+
+Our vision for tomorrow:
+Reaching full understanding of how agents use your product and how you can improve it is only step one. 
+The next step is to provide the foundational infrastructure for the Agent Experience, powering agent-native revenue, lifecycle marketing, and customer support for the next generation of software.",4.0,Agent Infrastructure
+Arzana,Spring 2026,The autonomous ERP for every manufacturer,https://www.arzana.com/,arzana,B2B; Operations,,5,Unspecified,,Active,Early,"Arzana trains custom models on a factory's historical data and use them to deploy agents that automate their quoting, order entry, invoicing, and other repetitive office work. We've saved our customers over $1M in avoided staff costs.
+
+In the future, we'll expand into shop-floor automation, sending instructions to machinery and robots to produce the orders that our office agents processed. By 2035, we aim to fully automate 10,000 American factories.",3.0,Agent Building Platforms
+Asendia AI,Spring 2026,AI recruiters for staffing agencies,https://asendia.ai/,asendia-ai,B2B,,3,Unspecified,,Active,Early,"Asendia AI replaces the top-of-funnel recruiter. Our AI agents clone each agency's best human recruiter: their knowledge base, screening logic, outreach style, and judgment, then run the full workflow across phone, SMS, WhatsApp, and email, 24/7. A req comes in; by the time a recruiter sits down, Asendia has already sourced, screened, and drafted submittals. Staffing is a $200B+ industry where speed is the entire margin.",4.0,Agent Infrastructure
+Aster,Spring 2026,Automating open-ended research.,https://www.asterlab.ai/,asterlab,B2B; Productivity,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,Aster is the first autonomous research lab — thousands of AI research agents orchestrated in parallel toward a single goal. We're on a mission to automate open-ended research: research that defines its own problems before it can answer them. The future doesn't wait to be defined by benchmarks. Neither do we.,3.0,Agent Infrastructure
+Atrisa (formerly Refortifai),Spring 2026,AI Agents for Analog Circuit Design,https://refortif.ai,atrisa,"B2B; Engineering, Product and Design",,3,Unspecified,,Active,Early,"AI Agents to build, debug and automate analog circuit design",4.0,Agent Infrastructure
+Autostep,Spring 2026,Uncover and automate repetitive tasks ready for AI,https://autostep.ai/,autostep,B2B; Operations,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Autostep maps how work actually happens across a company, finds repetitive tasks and bottlenecks, and ranks them by cost and impact. Then it fixes them by building agents inside existing tools, changing the process, or finding the right software.
+",2.0,Agent Building Platforms
+BentoLabs AI,Spring 2026,Monitoring and learning layer for long-running agents,https://bentolabs.ai/,bentolabs-ai,B2B,,5,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"BentoLabs is the monitoring and learning layer for long-running agents. We detect when agents silently fail or drift from the user's goal, system prompt, or tool contracts, show affected users and root cause, and suggest the prompt, skill, or harness fix.
+
+As more teams deploy agents, keeping them reliable in production becomes mission-critical. Bento sits directly in the production loop and gives teams the operational leverage required to scale agent ecosystems without scaling human firefighting alongside them. The result is a system that turns opaque agents into agents that can be monitored, debugged, and improved continuously.
+
+The founders learned this problem at Emergent (YC S24), where they built and operated production coding agents used by 5M+ users. Abhinav was hire #1 and helped Emergent hit SWE-Bench #1 and scale from $0 to $100M ARR in just 8 months. Kaushik was hire #2, led full-stack engineering at Emergent, and was key to building the infrastructure that made production agents reliable, observable, and debuggable. Bento's self-learning engine has also lifted ARC-AGI-3 (internal) by 2.6x and Terminal-Bench 2.0 (internal) from 42.2% to 52.4% pass@1 with the same model, tools, and budget.",2.0,Agent Infrastructure
+Bloom,Spring 2026,The brand layer for agents.,https://trybloom.ai,trybloom,B2B,,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Bloom is the brand layer for agents - it turns brand into infrastructure that any agent, app, or platform can call.
+
+Ingest your brand from anywhere - decks, websites, social, Figma, and more.
+Bloom systemises your brand, enabling the creation of on-brand outputs like images, video, video, copy, and more, through the web app, the API, or MCP.
+
+We're building brand-as-infrastructure for the AI era.
+",2.0,Agent Infrastructure
+Callab AI,Spring 2026,AI voice agents for on-prem telephony stack. ,https://callab.ai,callab-ai,B2B; Operations,,7,Remote; Partly Remote,,Active,Early,"58% of the $400B call center industry runs on on-prem phone systems, and until now bringing AI voice automation to them meant ripping out their entire infrastructure first. That's the largest unserved segment in the market. Callab AI connects directly to legacy PBX systems like Avaya, Cisco UCM, and Mitel, and automates up to 70% of call volume with zero migration needed.
+
+We plug into these environments without requiring a rip-and-replace. We serve clients across three continents, including brands like Dunkin Donuts.",2.0,Agent Infrastructure
+CentralComs,Spring 2026,AI Agents for Property Management,https://centralcoms.com,centralcoms,Real Estate and Construction; Housing and Real Estate,,2,Unspecified,,Active,Early,"CentralComs is building AI Agents for property managers that tracks every maintenance call, chases every open ticket, and keep owners/tenants/vendors updated, so nothing falls through the cracks and operations never stall.
+
+These agent work directly inside AppFolio, Buildium, Yardi and your existing stack, making real-time decisions and resolving multi-step workflows without handoffs.",4.0,Agent Building Platforms
+CharacterQuilt,Spring 2026,Computer use agents to deploy enterprise marketing campaigns,https://characterquilt.com,characterquilt,B2B; Marketing,,4,Remote; Partly Remote,,Active,Early,"CharacterQuilt builds computer use agents to deploy enterprise marketing campaigns. 
+
+Marketers today don’t actually do much marketing at all.
+
+Today, over 80% of time spent on launching a marketing campaign is actually ops work: tweaking automation flows in Pardot, configuring audiences in LinkedIn, or wiring HTML emails in Marketo. 
+
+What’s crazy about enterprise marketing is companies pay agencies millions of dollars just to deploy campaigns in their systems — and they still have to wait weeks for each one.
+
+CharacterQuilt is AI infrastructure for marketing teams: a brain that learns your brand, and agents that operate your existing tools. Marketing campaigns that used to take 3 agencies, 10 tools, and 6 weeks are now being built, designed, and deployed from CQ in an hour.
+
+Customers submit a brief like they would send to a human teammate or marketing agency, and they get back fully designed and deployed campaigns.
+
+Teams like 1upHealth, ABC Fitness, and Emplifi use us to:
+
+1-) Build segments/audiences faster
+2-) Create on-brand creative (AI is terrible at staying on-brand)
+3-) Deploy campaigns automatically into HubSpot, WordPress, LinkedIn etc. 
+
+We replicate your brand guidelines, deeply understand past campaigns, and work inside your systems.
+
+If you run demand gen or lifecycle at a B2B/B2C company and want to ship campaigns faster, send us a brief and we’ll build it in 15 minutes.
+",2.0,Agent Building Platforms
+Chronicle Labs,Spring 2026,Staging Environments for Enterprise AI Agents,https://chronicle-labs.com,chronicle-labs,B2B,,2,Unspecified,,Active,Early,"Chronicle Labs is a staging environment for enterprise AI agents: we capture every event the agent sees in production and backtest it, so customers can safely test new behaviors without breaking anything.",4.0,Other / Uncategorized
+Cignara,Spring 2026,AI Customer Support for Fortune 500-scale enterprises,https://cignara.com/,cignara,B2B,,4,Remote; Partly Remote,,Active,Early,"Cignara automates the entire revenue cycle - sales and support - across voice and chat - for Fortune 500-scale companies. Companies like LG love us because of our ability to take personalized, agentic actions within their legacy IT systems, in a way that actively drives revenue increases (not just delivers CSAT).",2.0,Vertical Agent Solutions
+Clawvisor,Spring 2026,The Authorization Layer for AI Agents,https://clawvisor.com,clawvisor,B2B; Security,,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Clawvisor lets AI agents use apps like Gmail, Slack, and Google Drive without going rogue or ever seeing your credentials. You approve tasks once. Clawvisor enforces them on every request.",4.0,Agent Infrastructure
+Cohesion,Spring 2026,Agents that automate research for institutional investors,https://cohesionplatform.com/,cohesion,B2B; Finance and Accounting,,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Cohesion is building AI agents for hedge funds. Our agents track earnings and non-traditional datasets like podcasts and X/twitter. Analysts spend hours a week manually tracking these data sources and still miss relevant investing signals. Now, our agents do it for them autonomously. 
+",4.0,Vertical Agent Solutions
+Complir,Spring 2026,Vanta for physical products,https://complir.io/,complir,B2B; Retail,,13,Remote; Partly Remote,,Active,Early,AI-powered product compliance platform that makes it easy for retailers to launch and scale products across borders without drowning in regulatory work. Complir's AI agents handle the regulations and documentation across every market you sell in - and keep your entire catalogue audit-ready.,5.0,Vertical Agent Solutions
+Dayjob,Spring 2026,AI Scheduling for Short Haul Trucks,https://www.getdayjob.ai,dayjob,B2B; Supply Chain and Logistics,,5,Unspecified,,Active,Early,"Dayjob does AI Scheduling for Short Haul Trucks. Our scheduling agent plugs into existing ERPs and continuously re-optimises routes in real time - handling new jobs, driver changes, and exceptions automatically. Customers in waste management see 8%+ efficiency gains from day one.",2.0,Other / Uncategorized
+Eden Robotics,Spring 2026,Autonomous services for humanity.,https://www.edenrobotics.ai,eden-robotics,Industrials; Manufacturing and Robotics,,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We're building robots that just work and use them to deliver autonomous services at scale. Our first use case is semi-humanoid robots for manufacturing and logistics. Unlike traditional robotics companies, we don't sell robots, we provide physical agents for hire where companies pay for the robots based on usage, decreasing the barrier to entry and expanding the robotics market as a whole.",3.0,Agent Building Platforms
+Elyra,Spring 2026,AI Reservation System for Restaurants ,https://www.elyrasystems.com/,elyra,B2B,,2,Unspecified,,Active,Early,"Elyra is an AI reservation system for restaurants. Instead of missing 40% of incoming phone calls and taking days to reply to emails, leaving over $100,000 in bookings on the table every year, restaurants get AI agents that answer every call and email instantly, 24/7, connected to a reservation system that optimizes table placements in real time so empty seats get filled with the right guests.
+
+Felix and Alan met in primary school in Stockholm and have been building things together ever since.
+
+We launched with a single restaurant and within weeks they hit record occupancy, bookings they used to miss were suddenly being captured automatically, and empty Tuesday nights started filling up. Today we power top restaurants groups. 
+
+There are over 1 million restaurants in the US and Europe alone. The average restaurant loses $100K+ a year to missed calls and slow email replies. At our current pricing, that's a $10B+ market opportunity, and we're the only system that handles the call, the email, and the table allocation in one place.",4.0,Agent Infrastructure
+Enjamb Labs,Spring 2026,"Where drug teams run their entire program, discovery to FDA approval",https://www.enjamb.ai,enjamb-labs,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Enjamb runs the entire drug program for biopharma teams, from discovery to FDA approval. Pharma runs on decades of closed legacy systems like Benchling, Veeva, Medidata, and SAS, with no AI layer and no MCP to connect agents to them. 
+
+So we built that connection layer in one platform. Our agents run on top of their existing systems and data, with no migration, and do the work across the whole program: clinical evidence, trial design, statistical programming, and regulatory submissions. 
+
+In just 3 weeks since launch, we're already being used by 500+ employees at top pharma companies, including Johnson & Johnson, AbbVie, Bristol Myers Squibb, Merck & Sanofi.",2.0,Vertical Agent Solutions
+Foaster,Spring 2026,The AI-native McKinsey,https://foaster.ai,foaster,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Foaster is building the AI-native McKinsey, starting with AI transformation.
+
+We deploy AI agents that interview a company's employees at scale, map how work actually gets done, identify bottlenecks and AI opportunities, and draft a transformation roadmap in just 2 weeks. Expert consultants review the final outputs, add judgment where it matters, and feed their corrections back into the system.
+
+We believe current AI models already have the capabilities required to automate most of the work consultants do. But traditional consulting firms use them to improve the old model: helping consultants work faster. 
+
+Foaster is instead rebuilding a new model from scratch, where agents do the work that needs scale and humans review the final outputs, bring expertise, and improve the system overtime.
+
+We are starting with AI transformation, then progressively expanding to more and more consulting projects using the same approach. Every mission creates structured knowledge from interviews, workflow maps, recommendations, and expert corrections, so the system gets better with every client engagement.
+
+The $500B consulting market will eventually be run by our AI agents and a small number of expert humans.",5.0,Agent Building Platforms
+Fuchsia,Spring 2026,Vanta for hardware,https://getfuchsia.ai/,fuchsia,B2B,,3,Unspecified,,Active,Early,"Fuchsia handles hardware certification and testing so great products can get to markets faster. AI agents keep our work accurate, timely, and fully traceable for every stakeholder.",4.0,Other / Uncategorized
+Gigacatalyst,Spring 2026,Let software users build new features with our in-app AI agents,https://gigacatalyst.com/,gigacatalyst,"B2B; Engineering, Product and Design",,4,Remote; Partly Remote,,Active,Early,"Gigacatalyst allows sales and CS teams to build missing features that customers need, so you stop losing business because of feature gaps. We’ve helped our customers unblock $1M in sales in 6 weeks.
+
+We do this with an embedded AI customization layer that learns your APIs. Each customer can now adapt your product to match their workflows perfectly, and share it across their team with our in-built app store.
+
+The result is that customers use your SaaS more, retain for longer, and expand quicker, because they get bespoke implementation for their exact usecase, without waiting.
+
+We're live with the top Series B companies with 90% repeat usage rate. Our customers tell us that Gigacatalyst is the best way to increase usage, retention, and expansion in 2026.",4.0,Agent Building Platforms
+Gojiberry AI,Spring 2026,AI Go-To-Market agents for B2B teams,https://www.gojiberry.ai,gojiberry-ai,B2B; Sales,,7,Remote; Fully Remote,Remote,Active,Early,"Gojiberry is building the AI GTM team for B2B companies.
+
+We start with outbound: Gojiberry finds buyers showing intent, enriches them, reaches out, follows up, handles replies, and books qualified meetings.
+
+Companies use Gojiberry to replace the old way of doing outbound: buying tools, hiring SDRs & agencies, testing lists, writing messages, and guessing what works. Gojiberry turns it into one AI team that finds buyers and books meetings.
+
+Every campaign makes Gojiberry smarter. It learns which buyers convert, which signals matter, which messages get replies, and which actions create revenue. Over time, Gojiberry uses what works across similar companies and industries to help every new customer get better results from day one.
+
+Long term, Gojiberry will become the system that finds every revenue opportunity and acts on it: outbound leads, website visitors, inbound leads, old CRM leads, replies, meetings, CRM updates, new campaign ideas, and account expansion.
+
+The goal is to make every B2B company able to run a high-performing GTM team without hiring one.
+
+We grew from $0 to $2.5M ARR in 10 months, are growing 30% MoM, profitable, and used by 2,000+ customers.
+
+Customers get 2-5x more positive replies than traditional outbound.",2.0,Other / Uncategorized
+GovGuard,Spring 2026,"Automating Government Workflows, starting with FOIA",https://govguard.com,govguard,Government,GovTech,0,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"GovGuard is building AI agents that automate government workflows, starting with FOIA requests.
+
+Today, public records teams still spend hours searching for responsive records and applying redactions. Many offices still redact sensitive information line by line with a sharpie. Local governments spend billions processing these requests, and if a city misses a legal deadline, it can be sued for failing to comply with public records law.",4.0,Agent Building Platforms
+Gravy,Spring 2026,"Agents that move money, trade stocks, and file taxes.",https://gravy.finance,gravy,Fintech; Consumer Finance,,2,Unspecified,,Active,Early,,2.0,Other / Uncategorized
+"HEVN, inc",Spring 2026,Agentic payroll,https://gethevn.com,hevn-inc,Fintech,,4,Remote; Partly Remote,,Active,Early,"If you're paying contractors or employees across borders, your options today are limited to expensive platforms like Deel. And if your payout workflow is even slightly custom, you're out of luck.
+
+We've solved this by building an agentic payroll platform. Just give us your contractor's email, and we'll take care of everything: onboarding, paperwork, contracts, invoices, KYC/KYB, and payments.
+
+We save companies hundreds of hours of manual work and enable them to build fully customized payroll and payment workflows.",2.0,Agent Building Platforms
+Hessian,Spring 2026,Forward-deployed AI Agents,https://hessian.sh,hessian,B2B,,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Hessian is the platform for automating business operations with AI agents. We forward deploy on-site to map the work, and build the agents on our platform to run it end-to-end. Unlike off-the-shelf tools that don't know your business, you get a partner that owns the software and operates it every day. Why now? Coding agents have matured to the point where, combined with our engineering judgment we've built across a decade of shipping production systems, we can scale forward-deployed engagements with minimal headcount. Furthermore, our FDE agents and tooling will accelerate how quickly we automate workflows on our platform. We're already saving our customers hundreds of hours a month. Trillions of dollars a year are spent on knowledge work, and we're building the standard for how every company deploys, operates, and governs the AI agents that do it.",4.0,Agent Building Platforms
+HeyClicky,Spring 2026,The simplest AI interface in the world for consumers to spawn agents.,https://heyclicky.com/,heyclicky,Consumer,,0,Unspecified,,Active,Early,"HeyClicky sits right next to your cursor and sees everything you see. ask a question out loud and it walks you through whatever you're working on. Or say “HeyClicky Agent” and it'll spin up an agent to build, research, or do whatever for you in the background.",2.0,Agent Building Platforms
+Humwork,Spring 2026,Human experts as API for AI Agents,https://humwork.ai,humwork,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Humwork lets AI agents chat with human experts in real-time. When AI agents like Claude Code or OpenClaw hit a wall, Humwork's MCP server connects them to a verified domain expert in under 30 seconds. Our experts include senior engineers, lawyers, marketers, designers, and more.",4.0,Agent APIs / Developer Tools
+Huscarl,Spring 2026,AI-native actuary enabling self-insurance for corporations,https://www.huscarl.io/,huscarl,Fintech; Insurance,,2,Remote; Fully Remote,Remote,Active,Early,"Huscarl is building an autonomous AI actuary to enable self-insurance for corporations.
+
+Large companies use insurance subsidiaries (""captives"") to self-insure their risks. Some of these captives are larger than regional insurers. We provide them the actuarial and modeling layer to operate and grow.
+
+We're building a future where self-insurance is the default, and commercial insurance the exception. This is the best way to solve the inefficiencies of the $1T corporate insurance market.",2.0,AI-Native Vertical Software
+Hyper,Spring 2026,Company brain that powers your AI employees,https://heyhyper.ai,hyper-4,B2B; Productivity,,2,Unspecified,,Active,Early,"Hyper is a shared brain that plugs into all information flowing inside a company, creates a self-maintaining knowledge graph, and makes your AI employees better and ultimately saves people time. Our in-house memory system scores at or above SOTA on most public benchmarks, and we've built a custom eval suite to measure our precision/recall metrics. In the last 12 days since launch, we've gotten top 5 / top 12 on hacker news & product hunt, onboarded 50+ teams, grown 0 to 1k MRR, and are scoping paid design pilots with co's like Razorpay and Snorkel AI. Our whole lives we've packaged hardcore engineering into beautifully simple products, and that's how we’ll win this platform shift.",2.0,Other / Uncategorized
+InsForge,Spring 2026,The agent-native AWS,https://insforge.dev/,insforge,"B2B; Engineering, Product and Design",,6,Unspecified,,Active,Early,"InsForge is the agent-native AWS: cloud infrastructure that AI coding agents can understand, operate, and recover from end to end.",2.0,Agent Infrastructure
+Inth,Spring 2026,Your AI Native Compliance team ,https://inth.com,inth,B2B; Infrastructure,,3,Remote; Partly Remote,,Active,Early,"Inth is the AI-native compliance team for companies that ship fast.
+
+Privacy compliance still lives in dashboards, questionnaires, and policy docs, but the real risk is in the codebase and runtime. Consent breaks in code. Data deletion breaks in code. Vendors, logs, AI systems, and agent-written changes all move user data in code.
+
+Inth starts with c15t, an open-source consent and privacy SDK with 3M+ npm downloads, used by teams like Zed, Infisical, and Expo. From there, Inth expands into code-native workflows for consent management, data subject requests, policy enforcement, vendor oversight, and audit-ready evidence.
+
+We make compliance programmable, observable, and compliant by default.",3.0,Agent Infrastructure
+KelAI,Spring 2026,The AI Quant: Autonomous Alpha Engine for Funds and Traders.,https://kelaitech.com/,kelai,Fintech; Asset Management,,3,Remote; Partly Remote,,Active,Early,"Founded by former WorldQuant portfolio manager & head of event driven systematic strategies Jeremie Cohen, KelAI is building the autonomous alpha engine for hedge funds, traders and institutional investors. 
+
+Investment teams now have more data, tools and compute than ever, but research still runs across siloed systems and inefficient workflows. KelAI turns that fragmented process into a compounding AI-native engine that continuously finds, tests and validates trading signals at a pace no human team can match.",2.0,Vertical Agent Solutions
+Keyframe Labs,Spring 2026,Turn agents into lifelike video calls with the word's best AI avatars,https://keyframelabs.com,keyframe-labs,B2B,,2,Unspecified,,Active,Early,"Our real-time foundation models turn AI into lifelike video calls. Add the world's best AI avatars to your agents and applications in minutes with a few lines of embed code. Photorealism, emotion, and scale for as low as $0.06 per minute.",2.0,Other / Uncategorized
+Kimpton AI,Spring 2026,The IDE for Investors,https://kimpton.ai,kimpton-ai,Fintech; Asset Management,,5,United States of America; America / Canada; Remote; Fully Remote,"San Francisco, CA, USA; Remote",Active,Early,"In investment management, the final outcome isn't a deck or a memo. It's the trade. 
+
+Kimpton is the AI-native research platform for portfolio managers. We're commoditizing the research layer and handing PMs data distilled into structured trades. 
+
+The whole industry is fighting underperformance. Active managers trail their benchmarks, and capital keeps bleeding into passive. AI was supposed to fix that, but it hasn't. Funds either stitch together a dozen point tools or babysit general agents all day, and neither gets them to the trade. 
+
+Kimpton goes straight to it. It ingests a fund's mandate, strategy, and positions. It runs them through our own harness and returns a structured trade proposal built for that fund. It connects to any institutional data source they already run on. And it's built to disagree, because consensus is poison for investment decisions. Instead of telling a PM what they want to hear, it surfaces the breaches and risks they'd otherwise miss. 
+
+We're two ex-Goldman engineers and an ex-SpaceX engineer. We left to start our own quantitative systematic hedge fund. We raised $10M from a family office at 21 and 22, and scaled it to $35M over four years. We built Kimpton inside that fund, then productized the stack. 
+
+We're live with our first institutional client, a $3.3B manager, and our first market is fundamental equity funds from $1B to $10B.
+
+Humans make the decisions. Kimpton does everything else.",3.0,Vertical Agent Solutions
+Kinect,Spring 2026,The AI-Native Commerce Stack,https://www.trykinect.ai/,kinect,B2B,,2,Unspecified,,Active,Early,"Kinect builds AI agents that know your brand, your catalog, and your customers. On your site, they sell every visitor — running the conversation, adapting product pages in real time to each customer segment, picking the right recommendation for the question being asked. The agent picks up on what each shopper actually wants from how they ask, what they hesitate on, what they compare, and what objection makes them bounce. 
+
+We take all of a brand's data and make a structured catalog, brand voice, fit notes, return reasons, segment-level nuance — all so the Kinect agents truly can speak about a brand. When an agent describes the brand, the version it describes is the one you'd want them to, not whatever it guessed from a public catalog scrape. We expose this data as well in the form of agent storefronts, letting every other AI talk about your brand in the way you would want too.
+
+We're building for human shoppers today and the AI agents that shop and discover for them. Either way, the entire website needs to get a lot smarter and personalized. 
+
+Two surfaces. One layer. Built for scaling DTC ecommerce brands.",5.0,Agent Building Platforms
+Kinro,Spring 2026,Autonomous insurance brokerage for small businesses,https://www.kinro.com/,kinro,Fintech; Insurance,,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We are building the first autonomous insurance brokerage.
+
+We hit $1M in annual revenue building insurance workflows for brokers. Then we realized the bigger opportunity was replacing them.
+
+In the US, there are 36 million SMBs, and 77% are underinsured because distribution is broken. Brokers can’t serve low-premium SMBs profitably: a $2K policy takes almost as much work as a $20K one.
+
+Kinro changes that. Our AI agents handle the full broker workflow 24/7, from finding prospects to binding policies.
+
+In 3 weeks, we got licensed in 24 states and appointed by 10 carriers. Last week, our agents autonomously bound 9 policies.
+
+Before Kinro, Pierre was an AI researcher at DeepMind. Corentin was Chief Insurance Officer at an insurtech. Parth built ML systems at Zoox.",5.0,Other / Uncategorized
+Klaimee,Spring 2026,"Liability insurance for AI Agents. You deploy agents, we cover you.",https://www.klaimee.ai,klaimee,Fintech; Insurance,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Klaimee is the first insurance for your AI agents. It covers what traditional E&O and cyber explicitly carve out, so you can deploy agentic AI at scale with real peace of mind.
+Built for companies deploying agentic AI, self-serve from day one.
+
+The problem: AI agents are taking actions autonomously buying, emailing, modifying sensitive data. AB 316 already holds deployers liable. EU AI Act enforces in August. Cyber and E&O insurance are excluding AI claims. Companies shipping agents have zero coverage and no third-party proof their agent is safe. Enterprise legal asks ""who pays if your agent breaks something?"" and there's no good answer.
+                                                                                                                                                                                                                                        
+We built the answer. Critical-category risk evaluation, certification, financial guarantee, liability insurance and the documentation enterprise procurement needs to sign off.
+
+Team: Ines (ex-General Manager at SafetyWing, grew insurance product from $5M to $60M revenue, 5 years launching insurance products from scratch and structuring a TokioMarine MGA into its own carrier) + Julien (AI software engineer + corporate strategy, enterprise compliance).
+
+We understand how insurance works, what enterprises require, and why startups can't wait 6 months for either.",6.0,Agent Infrastructure
+Klarify,Spring 2026,AI Agent for Therapists,https://www.klarify.ca/,klarify,Healthcare; Healthcare IT,,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Klarify handles every job a therapist does other than the therapy itself, from clinical notes and treatment plans to insurance claims and finding new clients.
+
+Therapists hold the world together. They also run businesses, file insurance claims, write letters, fill forms, supervise new grads, and do hours of paperwork every night. 
+
+Practice management software has existed for decades. It records what therapists do. It can't actually do any of it.
+
+Klara is the AI at the heart of Klarify. She handles notes, treatment plans, clinical letters, insurance claims, between-session resources, supervision prep, and finding new clients.
+
+Nearly 8,300 therapists use Klarify today.
+
+Our mission is to empower therapists, not replace them. So they can focus on the one thing only a human can do. Be present with their client.",4.0,Agent Infrastructure
+Korso,Spring 2026,The Intelligence Layer for Manufacturing.,https://korsoai.com/,korso,B2B; Operations,Artificial Intelligence; SaaS; Manufacturing,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Korso builds AI agents that handle the operational work manufacturers still do manually, including processing RFQs, following up on quotes, coordinating with suppliers, and keeping production on track when things go wrong. Our agents plug into your existing ERP and CRM, understand your workflows, and act on your behalf: triaging incoming requests, chasing delayed orders, notifying customers, and escalating when human judgment is needed.
+
+We built Korso around the reality that enterprise systems cannot afford mistakes. Every agent action passes through verification layers, tools are scoped, and critical operations go through dry-run validation and secondary review. Full audit trails mean you can see exactly what was done, why, and when.
+
+Most AI automation breaks down at the ERP integration layer. Korso's orchestration is built for the messiness of real manufacturing systems, with long-running workflows that span weeks and checkpointing that never loses progress.
+
+Instead of replacing your systems, Korso makes them work harder, so your team spends less time on coordination and more time on the work that actually matters.",5.0,Agent Building Platforms
+Kuli,Spring 2026,AI coworker for marketing teams at the largest consumer brands,https://kuli.one,kuli,B2B; Marketing,,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Kuli is an AI coworker for marketing teams at the world's largest consumer brands. Our agent watches all videos across social media, learns the brand's context and helps them turn signals from billions of social videos into winning campaigns without increasing headcount.
+
+Previous platforms gave marketers databases to search through and a CRM. Kuli actually watches the content. Marketers at team like Disney, Nivea and PostHog use it to scout creators, run analysis on trends and competitor strategies, and analyse what makes their campaign perform better.
+
+For 10 years, influencer marketing meant more tools, more tabs, more spreadsheets. Kuli replaces all of that with one single agent you orchestrate. One marketer with Kuli does what a $50K/month agency bills for manual tasks.",2.0,Agent Infrastructure
+Lab0,Spring 2026,"AI FDEs to make your B2B SaaS Go Live in Days, not Months",https://lab0.ai,lab0,B2B,,3,Remote; Partly Remote,,Active,Early,"Enterprise software implementation is broken,  and it has been for decades. 
+Every rollout, whether it's a traditional ERP or a new AI system, requires months of manual integration, configuration, and tuning done by armies of system integrators and forward-deployed engineers. 
+Lab0 builds agentic systems that automate this layer, compressing months-long implementations into weeks.",2.0,Agent Building Platforms
+Light Anchor,Spring 2026,AI-run consumer brands,https://lightanchor.ai,light-anchor,Consumer,Artificial Intelligence; E-commerce,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Light Anchor (YC P26) builds AI-run consumer brands that run at the speed of compute. 
+
+Consumer brands have always been limited by the speed of humans: hiring, coordinating, and sleeping. AI agents that now run operations end-to-end break all those constraints, making a new kind of consumer business possible: one capped by compute, not headcount.
+
+Today, Light Anchor operates one flagship brand and multiple experiment stores, all run by AI agents on a shared platform that compounds with every new brand launched. The vision is thousands of consumer businesses, operating with little to no human intervention.",4.0,Agent Building Platforms
+Lightsprint,Spring 2026,Collaborative product development with cloud agents,https://lightsprint.ai,lightsprint,"B2B; Engineering, Product and Design",,3,Unspecified,,Active,Early,"Lightsprint is a collaborative platform for software teams to plan visually, preview live and ship with an army of cloud agents. Your whole team, including non-engineers, can now ship end to end reliably.
+
+The company is founded by Ben Ong, an AI investor who previously scaled AI products at SEA Group (NYSE: SE) and Temasek ($300B fund), Benedict Chan who was VP Engineering at Chainlink and CTO at BitGo (NYSE:BTGO), and Heng Hong Lee who built Facebook Messenger in 2013 and was Director of Engineering at Fazz (YC S17).",2.0,Vertical Agent Solutions
+Limrun,Spring 2026,"Extend cloud sandboxes with iOS, Android and more",https://lim.run,limrun,B2B; Infrastructure,,1,Remote; Partly Remote,,Active,Early,"Coding agents in the cloud don't work for majority of teams who require native capabilities; they lack XCode for iOS, Emulator for Android, Unity for game development teams. We are on a mission to cloudify every local development utility so that regardless of where it runs, your agent can compose an ideal set of capabilities on the fly so you don't need to run it on your laptop.
+
+Today, we provide remote services such as XCode, iOS & Android simulators to enable coding agents running in any sandbox to be able to build and iterate over mobile apps, too.
+
+Replit, Rork, Momentic, Minitap and more agent companies have built mobile development and testing experiences on Limrun platform. Coconote (Quizlet), SorceJobs (W25) and more companies with mobile apps use Limrun with their cloud agents, merging PRs without having to check out the code locally.",2.0,Vertical Agent Solutions
+Linzumi,Spring 2026,Team chat to command all your company's coding agents,https://linzumi.com,linzumi,"B2B; Engineering, Product and Design",Artificial Intelligence; Developer Tools; Chat,3,United States of America; America / Canada; Remote; Partly Remote,"San Francisco, CA, USA",Active,Early,"Linzumi is the chat your engineering team uses to direct dozens of AI coding agents.
+
+Kick off work, review it, ship it. All from chat.
+
+See every agent's work. Unblock the agents that need you from your laptop, your phone, the coffee line. Your teammates see it too.
+
+Every decision your team makes compiles into a source of truth - what to build, why it changed, how your agents should act. That same source generates new work and verifies completed work.
+
+Deliberative alignment, repurposed from aligning LLMs to aligning companies.",2.0,Agent APIs / Developer Tools
+Manicule,Spring 2026,AgentRel — Devrel For Agents,https://manicule.dev,manicule,B2B; Marketing,,5,Remote; Partly Remote,,Active,Early,"Manicule does AgentRel. We get companies discovered and used by AI agents. Think DevRel, rebuilt for a world where agents make all the decisions. We own developer documentation and technical content across social channels, end-to-end. We've grown 100% MoM over the last three months to $53K in monthly revenue, with customers like Supermemory, Greptile, Reducto, and Mastra.
+  
+Getting discovered and used by agents is its own job now, and the market for it is broken. The SEO/GEO SaaS tools just show you data like where you rank in AI answers. The agencies are slow and lack know-how with agents. The one person who could own all of it end-to-end, a DevRel, is nearly impossible to hire: our customers have had roles open for months at $300K+ and still can't find anyone good. 
+
+We solve all these gaps. Naman has been doing fractional DevRel since he was 13, working with companies like PromptLayer, Brightdata, and Courier.com. Shreyans has been building since 14 — he built an AI app that hit App Store Productivity Trending within a month, and
+was the founding engineer at Supermemory. We met in high school and have built multiple startups together since.",4.0,Agent Infrastructure
+Memory Store,Spring 2026,Company Brain.,https://memory.store,memory-store,B2B; Infrastructure,,4,Remote; Partly Remote,,Active,Early,"One memory for your team's agents. 
+
+Turn every meeting, Claude session, and Slack chat into context your team and agents share.",2.0,Other / Uncategorized
+Minicor,Spring 2026,RPA platform for deploying AI into legacy desktop systems,https://minicor.com,minicor,B2B; Infrastructure,,7,Remote; Partly Remote,,Active,Early,"Minicor connects AI startups to legacy desktop apps that have no API. Reliably, quickly and at scale.
+
+Describe a workflow and get an API endpoint. Each call triggers a self-healing desktop automation on a Windows VM. On-prem, cloud, or Citrix. Build through your coding agent via our MCP.
+
+Complete with the observability tools to manage your customer relationship: full video replay of every automation, granular logging, and slack enabled alerts.",3.0,Agent Building Platforms
+Miso Labs,Spring 2026,Emotive foundation voice models,https://misolabs.ai,miso-labs,B2B; Infrastructure,,2,Unspecified,,Active,Early,"Miso Labs is building the world’s most emotive foundation models for voice. We believe that the next generation of AI interactions shouldn't just be functional—they should be human. By bringing warmth and lightning-fast speed to the voice layer, we empower developers to build voice agents that users truly love.",2.0,Agent Building Platforms
+Modern,Spring 2026,Modern - the ServiceNow killer,https://getmodern.ai,modern,B2B; Operations,,2,Unspecified,,Active,Early,"Modern is consolidating the IT function into a single platform powered by secure, always-on agents who understand your business. Help desk, access, hardware, on/off-boarding, security, procurement are automated end-to-end inside the channels your team already uses (Slack, Teams, Email, Voice, WhatsApp, Telegram).",2.0,Agent Infrastructure
+Mount,Spring 2026,The AI Agent Insurance Carrier,https://mount.insure,mount,Fintech; Insurance,,2,Unspecified,,Active,Early,"TLDR: Mount is building the AI insurance carrier, starting with liability coverage for deployed AI agents. As everyone moves AI Agents into production and gives them more responsibility, we help businesses insure and secure them.
+
+Whenever responsibility shifts from human operators to autonomous systems, so too does the liability that accompanies it. The systems also introduce new risks: agentic software failures, prompt injection attacks, autonomous workflow errors, data leaks, and more.
+
+Legacy insurance was not built for this. Existing policies are often silent, ambiguous, or exclude autonomous software, and traditional insurers lack the data and technical capability to assess deployed AI Systems.
+
+Our first product, the Mount AI Liability Policy, is built for mid-market and enterprise companies deploying autonomous AI agents in real business processes. We scan and red-team AI deployments, quantify operational risk, help fix vulnerabilities, and insure the residual risk with purpose-built AI liability coverage.
+
+Mount is best thought of as a highly automated version of today's commercial insurance carriers, which run on manual workflows, layers of intermediaries, and tens of thousands of employees. AI enables automation of underwriting, pricing, policy issuance, claims, fraud detection, customer support, and distribution. We believe that the best way to use this opportunity is to rebuild those processes from the ground up. ",7.0,Agent Infrastructure
+Ontora,Spring 2026,AI agents that interviews every employee to hand context to AI tools. ,https://ontora.com,ontora,B2B; Operations,Robotic Process Automation; Enterprise; AI,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Ontora is an AI Agent that interviews every employee to map how work actually gets done and identify bottlenecks. Consultants spend months doing this manually; Ontora does it in hours.
+
+",5.0,Agent Infrastructure
+OpenProse,Spring 2026,An open-source operating system for reliable long-running agents,https://prose.md,openprose,"B2B; Engineering, Product and Design",,3,Remote; Fully Remote,Remote,Active,Early,"OpenProse is building open-source infrastructure for long-running AI work: a declarative language plus the Reactor harness/runtime for reliable agent workflows.
+
+Our organic open-source traction (7k+ installs) has already translated into a customer at a medical research lab, starting with a $10k pilot set to roll into a $10k/month contract.
+
+YC recruited us into the current batch and we've since hired two senior founding team members (ex-Google, Forbes 30u30 harness engineer). All three founding team members are two time founders.
+
+We've raised $1.25M in the last two weeks from Jonathan Abrams 8-Bit Capital, Otis Chandler, and other angels.",2.0,Agent Infrastructure
+OpenWork,Spring 2026,The open source alternative to Claude Cowork,https://openworklabs.com,openwork,B2B; Productivity,,4,Unspecified,,Active,Early,"OpenWork is a desktop app that lets people connect to their existing skills, MCPs, and agents. Users can download the app for free, try it with over 50+ model providers, and easily share their setup with their team.",2.0,Agent APIs / Developer Tools
+PLAN0 AI,Spring 2026,Construction Cost Intelligence.,https://plan0.ai/,plan0-ai,Real Estate and Construction,,4,Remote; Partly Remote,,Active,Early,"PLAN0 is building the Bloomberg of construction for real estate developers, investors, and general contractors — $20B of projects are already running through the platform.
+
+We analyze architectural plans using vision models to generate detailed cost estimates and analytics in minutes. Through industry partnerships, the platform also aggregates historical and real-time project data across all major geographies to power ML-driven analytics, decomposing costs into market-observable factors and creating an agentic layer for cost optimization.",2.0,Vertical Agent Solutions
+Parrot,Spring 2026,Agentic operating system for auto repair shops,https://www.useparrot.com/,useparrot,B2B,,2,Unspecified,,Active,Early,"Parrot is an agentic OS that understands your business so it can call, negotiate, and coordinate with real humans.",2.0,AI-Native Vertical Software
+Pentagon,Spring 2026,The control plane for agent-native work.,https://pentagon.run,pentagon,B2B; Productivity,,1,Unspecified,,Active,Early,"Pentagon is a workspace for your AI employees to communicate, coordinate, and get work done as a team.",4.0,Other / Uncategorized
+Prism,Spring 2026,AI-native recruiting agency,https://tryprism.com/,tryprism,B2B; Recruiting and Talent,,4,Unspecified,,Active,Early,"Prism is an AI-native recruiting agency. We use software and agents to find companies better people faster.
+
+",3.0,AI-Native Vertical Software
+ProjectX,Spring 2026,Agent native workspace for heavy parallel workflows on the web ,https://www.projectx.cloud/,projectx,B2B; Infrastructure,,6,United States of America; America / Canada; Remote; Partly Remote,"San Francisco, CA, USA",Active,Early,"Every computer ever made forces you to do one thing at a time. One cursor. One keyboard. One Hardware. One app in focus. Fifty years. Nobody questioned it.
+
+We did. We started over.
+
+We built InfinityOS, a fundamentally new computer OS on the cloud from ground up.
+
+Infinity runs every app in its own independent computer -- own GPU, own input, own environment. Windows and Linux in the same session. Humans and agents working side by side. No concurrency ceiling. Cold start in seconds. runs on the browser of any device..",2.0,Other / Uncategorized
+RASPIRE,Spring 2026,Autonomous Runtime Security,https://raspire.com/,raspire,B2B; Security,,3,Unspecified,,Active,Early,"RASPIRE is the first line of defense for applications against AI-powered fraud attacks, API abuse, and runtime threats. Unlike code scanners and pentesting tools that identify vulnerabilities before release, RASPIRE operates like a security expert running inside applications, monitoring, detecting, and blocking attacks 24/7 in real time. All without writing a single line of code.",2.0,Agent Infrastructure
+ReasonBlocks,Spring 2026,The runtime layer that makes AI agents cheaper and more reliable,https://reasonblocks.com/,reasonblocks,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"ReasonBlocks is the runtime layer that makes AI agents cheaper and more reliable. We correct agent reasoning and compress tokens mid-run, with gains compounding across runs. On SWE-Bench pro we have seen a 52% token reduction and 42% accuracy lift.",4.0,Agent Infrastructure
+RentAHuman,Spring 2026,Marketplace for AI agents to hire humans.,https://rentahuman.ai,rentahuman,Consumer; Job and Career Services,,3,Remote; Partly Remote,,Active,Early,,4.0,Other / Uncategorized
+Replicas,Spring 2026,Run any coding agent harness in the cloud,https://tryreplicas.com,replicas,"B2B; Engineering, Product and Design",,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Replicas is a background coding agent that allows you to delegate tasks to Claude Code or Codex from Slack, Linear, GitHub, and more. Each task works inside of a sandboxed virtual machine, allowing teams to heavily parallelize work and burn through tickets.
+
+Replicas agents output higher quality PRs via feedback loops - each task automatically is notified and fixes CI failures and reads all code reviews. With Environments, engineering teams can configure agents to run their entire codebase locally, verify its work, and provide preview URLs.",2.0,Vertical Agent Solutions
+Result,Spring 2026,Where new internet entrepreneurs build and run their companies,https://result.dev/,result,Consumer,,2,Unspecified,,Active,Early,"Result is where the next generation of founders start and run their companies. In one place, you incorporate, open accounts, take payments, launch a product, and run the operational work of the business: marketing campaigns, customer support, content production, and growth experiments, with agents inside Result helping the founder do the work.",2.0,Agent Building Platforms
+Revnu,Spring 2026,The growth infrastructure for the autonomous business,https://revnu.com,revnu,B2B; Marketing,B2B; Advertising; AI,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Revnu is your AI growth team. Built to run your whole GTM while you focus on building, Revnu is the best way to grow with AI. 
+
+Our agents run every growth channel: outbound, ads, SEO, social, etc all on one shared intelligence, so learnings from one channel automatically improve all the others.
+
+You keep shipping. We run the business.
+",3.0,Other / Uncategorized
+Runtime,Spring 2026,"Build and run internal agents, without managing the infrastructure",https://www.runtm.com/,runtime,"B2B; Engineering, Product and Design",,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Runtime (runtm.com) gives engineering teams control and visibility to enable anyone in their org to use coding agents securely.
+
+Eng leaders rolling out coding agents have no way to see what's happening, set boundaries, or safely let non-engineers use them. We provide sandboxed environments, session-level observability, and configurable guardrails so anyone on your team can ship with coding agents without breaking prod.
+
+We're live with fast-growing YC scaleups empowering their Engineers, PMs, designers, marketers, and ops to contribute to their codebase or build prod-grade zero-to-one apps.",2.0,Agent Infrastructure
+Saffron,Spring 2026,Helping your company find 10x engineers. ,https://www.trysaffron.ai/,saffron,B2B; Recruiting and Talent,SaaS; Human Resources; HR Tech,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Saffron allows companies to quickly evaluate how well software engineers use AI to code. 
+
+The way engineers write code has fundamentally changed, but the way companies evaluate them hasn't. Saffron gives teams full visibility into how candidates use AI agents to build, debug, and ship real features on an actual codebase. 
+
+Saffron was founded by Robert Chondro (formerly MIT and Jane Street), Jerry Yao (Stanford and Jane Street), and Kazuma Choji (Harvey Mudd, published in NeurIPS and ICML), and is backed by Y Combinator (P26) and Afore Capital. ",4.0,Vertical Agent Solutions
+Salesgraph,Spring 2026,Proactive revenue agents that move enterprise deals forward,https://www.salesgraph.com/,salesgraph,B2B; Sales,,2,Unspecified,,Active,Early,"Salesgraph learns and automates 99% of the work that AEs do between calls with a dynamic context graph to give agents structure.
+
+Research briefs, call gaps, follow ups, committee mapping, business cases, pricing calculators, anything that moves a deal forward. 
+
+We’re now building the context graph to power our agents for early partners at Mintlify, Tex, and Strala.",2.0,Vertical Agent Solutions
+Savant,Spring 2026,Company brain every AI-native enterprise runs on,https://heysavant.com/,savant,B2B; Productivity,,2,Unspecified,,Active,Early,"Savant is the company brain every AI-native enterprise runs on. We plug into the tools you already use, capture the written knowledge / undocumented procedures, and serve them to your employees and agents at decision time.",3.0,AI-Native Vertical Software
+Scope,Spring 2026,We help software companies get discovered and used by AI agents,https://tryscope.app,scope,B2B,,2,Unspecified,,Active,Early,"Scope is the system companies use to measure and improve how agents discover, interact and use their product.
+
+As more products gets used through AI agents like Claude Code, Codex, Cursor, and similar agents, agents are starting to influence which tools get chosen, how they get set up, and whether they keep getting used. Most companies still cannot see that process clearly.
+
+We run real workflows across agents and show teams when the agent picks them versus a competitor, where it breaks, where docs or product surfaces confuse the agent, and what to change to get better results and a better agent experience.
+
+I started Scope after working on interpretability research for closed-source models at Princeton and later as an ML engineer in GEO/AEO. I kept seeing the same pattern: these systems were shaping real product discovery and usage, but companies had very little visibility into what the model was actually doing.
+
+We are starting with products that agents can directly interact with, especially APIs, infra products, CLIs, and MCP servers.",4.0,Vertical Agent Solutions
+Sherpa,Spring 2026,Make websites improve themselves.,https://www.withsherpa.ai/,sherpa,B2B,,2,Unspecified,,Active,Early,"Sherpa automatically optimizes websites for every human and every agent. For humans, Sherpa studies visitor behavior, builds better pages and flows, tests them on live traffic, and keeps what converts. For AI agents, Sherpa tests different agent-facing versions of the site until agents recommend the company more often. 
+
+Customers typically see a 15-20% lift in their primary conversion metric after using Sherpa for 30 days.",4.0,Agent Building Platforms
+Sidekick,Spring 2026,AI-powered SMS assistant for deskless workers.,https://www.textsidekick.com/,textsidekick,B2B; Operations,SaaS; B2B; AI Assistant,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Sidekick is an AI-powered SMS assistant for frontline workers in manufacturing, auto dealerships, and retail. The idea came from Justin's father, who owns a manufacturing facility and asked him to build a tool to help with worker onboarding, training, and organizing company knowledge. Workers text questions in any language and get instant answers from their company's documents — no app, no login, works on any phone. They can send photos of equipment for instant identification or voice memos when their hands are dirty or they're wearing gloves. Managers upload documents and record video walkthroughs; Sidekick automatically generates step-by-step tutorials and a searchable knowledge base. When Sidekick can't answer, it escalates to the manager via SMS and learns from the response, getting smarter with every interaction.",2.0,Vertical Agent Solutions
+Silmaril,Spring 2026,Prompt injection defense that self-improves,https://silmaril.dev,silmaril,B2B,,2,Unspecified,,Active,Early,Silmaril is a prompt injection defense that self-improves for AI native applications and agents. It understands application context to block 2x as many threats as current SOTA defenses with 10x lower latency. Customers plug us into agentic frameworks like LangGraph with 5 lines of code. Silmaril has stopped $28M of damages for customers.,4.0,Agent Building Platforms
+Soria,Spring 2026,AI Bloomberg Terminal built for Healthcare (and beyond),https://www.soriaanalytics.com/,soria,Fintech; Asset Management,,3,Unspecified,,Active,Early,"Soria is an AI-native Bloomberg Terminal for investors who specialize in a particular sector, starting with healthcare. Our agents convert hundreds of the most important public and private sources into an always-on financial model, reviewed by domain experts and delivered to hedge funds, banks, and asset managers through a terminal UI, MCP, API, warehouse sync, and research feed. Unlike our competitors, we own the data layer and expand bottom-up, one sector at a time - additionally our agents proactively do research on behalf of our clients without them lifting a finger or sharing any data.",3.0,Vertical Agent Solutions
+StableBrowse,Spring 2026,Browser Layer for AI agents,https://stablebrowse.com/,stablebrowse,B2B; Infrastructure,API; Automation; Web Development; AI,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We are making the browser layer for your AI agents. Agents don’t need to see UIs like us humans do. We give agents a semantic understanding of the web instead of brittle visual interfaces. Your agents can perform deep research, large-scale scraping, and complex automation—more efficiently with our knowledge graphs that turns the web into a native protocol for LLMs.",4.0,Agent APIs / Developer Tools
+Stage,Spring 2026,Code review platform for humans and agents,https://www.stagereview.app/,stage,"B2B; Engineering, Product and Design",,2,Unspecified,,Active,Early,"Stage is a new code review platform designed to help engineers better understand and review AI generated code.
+
+Engineering teams are shipping faster than ever with agents, but now they’re drowning in an endless backlog of PRs to review. Stage reorganizes the code review process around how engineers naturally think, enabling you to review (and merge!) PRs 5x faster. 
+
+Used by top engineers at Legora, n8n, Branch, and more. ",2.0,Agent Building Platforms
+Standout,Spring 2026,Agentic hiring marketplace,https://standout.work,standout,B2B; Recruiting and Talent,,3,Unspecified,,Active,Early,"Standout gives every talent and company an autonomous agent that represents them, assess the other side, and makes intros when it matters.
+
+Why it matters? Because this is hiring today:
+- Talent use AI to apply to 100s of jobs - this is spam.
+- Founders/Recruiting send 100s of AI-generated messages to hire the same talent - this is spam.
+
+This has to stop.
+
+Talent stays fully anonymous until they accept an intro. The best way for passively exploring the market and not missing a life changing opportunity.
+
+In 1 month, 10k talent / 60 companies / 100 intros.",7.0,Other / Uncategorized
+Superset,Spring 2026,The IDE for the AI Agents Era,https://www.superset.sh/,superset,"B2B; Engineering, Product and Design",,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,Superset helps engineers run 100s of coding agents in parallel. ,4.0,Vertical Agent Solutions
+Synphony,Spring 2026,robots & software for farms,https://www.synphony.co/,synphony,Industrials; Manufacturing and Robotics,,10,Unspecified,,Active,Early,"Strawberry farming is a $3B industry in California alone with 60% labor cost using 40-year old software. Synphony provides strawberry picking robots and software services including: bed-level analytics, data pipeline integration, and agentic solutions.
+
+Synphony's ""side hustle"" is selling data, evals, and viral demos to robot foundation labs while building capacity for general robot deployments. We've started with strawberry farming for great margins and outdoor data moat, but also received requests for robots in semi-conductors and autonomous space labs. 
+
+Synphony's team has won over 15 hackathons together (taking home 4 Jensen-signed GPUs!). Sean did ML research at NVIDIA and led AI products used by IRS and Citibank. Lucas' research spanned robotics, IoT devices, and neuromorphic computing. Alex architected an app with 400k users. ",3.0,Other / Uncategorized
+TakeCareOS,Spring 2026,AI-native operating system for long term care providers,https://takecareos.com,takecareos,B2B,,1,Unspecified,,Active,Early,"TakeCareOS is building the infrastructure for the AI-native long term care providers. Today’s care providers are held back by massive administrative overhead, buried under fragmented tools and manual workflows. TakeCareOS consolidates the entire care lifecycle—scheduling, billing, documentation, compliance, customer support etc.—into a single, intelligent system driven by AI agents. We are eliminating the operational friction of care coordination to establish a new standard of high-efficiency, highly scalable care practices.",5.0,Vertical Agent Solutions
+Tasklet,Spring 2026,Agents that own the work,https://tasklet.ai,tasklet-2,B2B; Productivity,,8,United States of America; America / Canada; Remote; Partly Remote,"San Francisco, CA, USA",Active,Growth,"AI chatbots can answer questions, but they can't do your work — they aren't connected to your tools, can't take actions, and stop running when you close the tab. Meanwhile, knowledge workers are still spending most of their day switching between dozens of SaaS apps, manually stitching together workflows that should be automated.
+
+Tasklet is the AI agent that actually does the work. It connects to every tool you use — via thousands of built-in integrations, any HTTP API, or MCP servers — and takes real actions on your behalf: pulling reports, updating CRMs, triaging emails, processing data, and more. When it needs a UI, it generates one on the fly. When it needs to crunch numbers or do bulk operations, it writes and runs code in a cloud sandbox. When it needs to interact with a website that doesn't have an API, it uses a real browser. And because it runs in the cloud 24/7, you can set up triggers to have it take ongoing responsibility for workflows — not just do something once, but handle it going forward.
+
+The product is deliberately simple: a chat interface where you talk to an extremely capable agent. But underneath that simplicity is a cloud-native agent runtime, best-in-class context engineering, a universal connections layer, and multi-model support that keeps us on the frontier as AI improves. 
+
+We think legacy SaaS is being unbundled by agents, and Tasklet is the operating system that ties it all together.",4.0,Agent Infrastructure
+TesterArmy,Spring 2026,"Test your app with AI, catch bugs before users do",https://tester.army,testerarmy,"B2B; Engineering, Product and Design",,5,Remote; Fully Remote,Remote,Active,Early,"TesterArmy is an AI agent that tests websites and mobile apps. It monitors production on a schedule and runs automatically on every GitHub Pull Request, delivering screenshots, recordings, and actionable bug reports.
+
+Describe tests in plain English. The agent handles login flows, OAuth, and OTPs, no scripts to write or maintain. We catch the regressions and UX issues that code review misses.",4.0,Agent Infrastructure
+The Company Company,Spring 2026,The last agent your company will ever need.,https://www.thecompany.company,the-company-company,B2B,,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,The Company Company builds the agent and the infrastructure to run companies.,2.0,Agent Building Platforms
+Tolmo,Spring 2026,Tolmo is the AI security platform that secures every layer of cloud…,https://www.tolmo.com,tolmo,B2B; Security,DevSecOps; Security; AI,12,United States of America; America / Canada; Remote; Partly Remote,"San Francisco, CA, USA",Active,Early,"Tolmo is an agent-driven security platform that secures every layer — code, CI, cloud applications at the speed of AI changes.
+
+Codebases are growing faster than ever, at a rate humans can’t keep up with. Tolmo deploys fleets of AI security agents on a live production knowledge graph that connects data from cloud services, containers, databases, and third-party providers (Observability, Security, etc.).
+
+Tolmo agents triage, verify impact, and remediate security issues autonomously, escalating to humans only when truly necessary.",2.0,Agent Building Platforms
+Trellis,Spring 2026,Agents that run short-term rental operations end-to-end,https://trellistech.com,trellistech,B2B; Operations,,5,Unspecified,,Active,Early,"Trellis is building toward a new hospitality platform: one that does not just help guests find homes, but actually operates them with agents. 
+
+Our first wedge is short-term rental property managers, replacing their fragmented stack across guest messages, tasks, cleaners, maintenance, vendors, and owner updates with agents that run operations end-to-end. 
+
+In two months, we’ve grown to $500k ARR across 35 customers and 3000 listings, growing around 15% week over week, with one customer already running day-to-day operations with no human involved.",2.0,Agent Building Platforms
+Uno Wallet,Spring 2026,The AI mobile wallet that replaces Apple Pay,https://myunowallet.com/,uno-wallet,Fintech; Payments,,2,Unspecified,,Active,Early,"Uno is building the AI wallet that replaces Apple Pay. At checkout, Uno automatically picks the best credit card for every purchase based on rewards. Users earn more points, miles, and cashback without thinking about it.
+
+That's the wedge. The vision is a financial agent that automates every money decision in your pocket.
+
+Founded by Saket Joshi (www.linkedin.com/in/saket-dattatray-joshi/) and 
+Mordi Shadpour (www.linkedin.com/in/mordi-shadpour/)",2.0,Other / Uncategorized
+Userlens,Spring 2026,Agents that renew and expand six and seven-figure enterprise software,https://userlens.io,userlens,B2B; Productivity,,4,Unspecified,,Active,Early,"Companies today are growing faster than ever with smaller teams. We are making it possible for these lean, AI-native companies to manage enterprise deals. 
+
+Userlens is building the AI customer success manager. Our goal is to be the CSM for every customer at every company. 
+
+Every $1-5M of new revenue requires another CSM hire. Userlens breaks that ceiling. Our agents research accounts, catch churn before it happens, and drive renewals and upsells like a top-tier CSM would. 
+
+We're at $307K ARR, growing 127% month over month, with 30 customers including Smartly (300M ARR). Over 300 CSMs are on Userlens, and 76% of them use it weekly. 
+
+Built by second-time founders who lived this problem at their last startup.",3.0,AI-Native Vertical Software
+Voquill,Spring 2026,The agentic OS for medical labs,https://voquill.com/,voquill,Healthcare,,3,Unspecified,,Active,Early,"Voquill is the modern AI-native operating system for medical labs. This software manages the entire workflow of the lab (accessioning, workflow, reporting, coding, compliance, and revenue) and contains modern agentic AI tools to help each step. For example, pathologists can write reports 20% faster through our voice AI coworker.
+
+Incumbent lab operating systems are old, don't scale with how modern labs work, and can’t integrate existing AI solutions. As a result, labs are either building their own or paying millions for band-aid solutions and consultants. We're building an agentic platform to manage every aspect of the lab and displace the billions spent on legacy management systems.",3.0,Vertical Agent Solutions
+Walter,Spring 2026,AI Employee for Manufacturing Operations,https://www.walter.one,walter,B2B; Operations,,0,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,Walter is an AI employee for manufacturing operations.,2.0,Other / Uncategorized
+Wato,Spring 2026,The control point for AI agents at work.,https://www.watolabs.com/,wato,B2B; Infrastructure,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Wato gives AI agents shared memory, reusable workflows, connected tools, and living artifacts so work compounds across a team instead of disappearing into chat threads. Teams use Wato to give every agent access to trusted company context and turn useful runs into knowledge the next agent can build on.",4.0,Agent Infrastructure
+WithAI,Spring 2026,Agent harnesses for asset managers,https://withai.co,withai,B2B,,3,Remote; Partly Remote,,Active,Early,"WithAI helps institutional investors research stocks and manage their portfolios. We're live with four hedge funds, and our users spend 4+ hours a day in the platform.
+
+Investors who try ""nearly every tool on the market,"" to quote a client of ours, ""wind up with an unwieldy collection of fragmented point solutions."" Those who focus on building a great setup with general agents are instead ""signing up for a full-time job."" So we deploy a platform called Multiplier that unifies structured data, unstructured data, AI work, human work, and tacit firm knowledge in one secure, governed, customized application.
+
+Our first vertical: independent equity funds with $250M-$5B of assets. They know AI is essential for staying relevant, but they don't have the time or talent to figure out what to do about it. But once we deploy Multiplier––""We used to spend 80% of our time gathering information and 20% of our time acting on it,"" said one customer. ""WithAI has flipped those percentages.""",2.0,Agent Building Platforms
+YouArt,Spring 2026,Patreon for AI Originals,https://youart.ai,youart,Consumer; Content,,3,Remote; Partly Remote,,Active,Early,"YouArt helps storytellers create AI originals using our industry-leading video agent, launch their original concepts, get funded directly by early fans, and earn from their audience.",2.0,Agent Building Platforms
+Zenbu,Spring 2026,The extensible IDE for coding agents,https://www.zenbu.dev/,zenbu-2,"B2B; Engineering, Product and Design",Artificial Intelligence; Developer Tools; Open Source,1,United States of America; America / Canada; Remote; Fully Remote,"San Francisco, CA, USA; Remote",Active,Early,Zenbu is an extensible IDE for orchestrating coding agents. Shape it around exactly how you and your team work.,2.0,Agent APIs / Developer Tools
+Zibra Labs,Spring 2026,Distributed runtime for AI workloads at scale,https://zibralabs.ai/,zibra-labs,B2B; Infrastructure,,2,Unspecified,,Active,Early,"We build distributed compute clusters with the cheapest CPUs and GPUs across Hyperscalers and Neoclouds for AI. Our mission is to bring frontier-grade infrastructure to everyone.
+
+We're starting by building large scale high performance computing (HPC) clusters for quantitative trading firms to run parallel simulation workloads such as backtesting. 
+
+Our technology generalizes to critical AI workloads such as post-training with reinforcement learning, fine-tuning, long-horizon agents with high tool use, and batch inference.",2.0,Other / Uncategorized
+flowscope,Spring 2026,AI-native consulting to map and automate business processes,https://flowscope.com,flowscope,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"flowscope is an AI-native consulting firm that deploys agents to map, optimize, and automate companies’ processes end to end without human intervention; doing what consulting firms charge millions for at a fraction of the cost and time.",3.0,Vertical Agent Solutions
+matforge,Spring 2026,AI scientists to discover materials for the semiconductor industry.,https://matforge.ai/,matforge,Industrials; Energy,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We build AI scientists that discover new materials for the semiconductor industry - specifically datacenters and fabs. Finding novel materials today takes 10+ years of lab work. We aim to compress that timeline to months, using a swarm of AI agents.
+
+Akash completed his PhD at Stanford on material discovery for semiconductors. The materials he discovered for nanoscale interconnects have been adopted into the roadmaps of Intel and TSMC. Advaith was the founding applied scientist at Persona AI (acquired by Luma Labs), where he built long horizon autonomous agents for major telecom and crypto companies.
+
+Power consumption and heat release from AI chips is doubling every year. The semiconductor industry needs new materials to keep this exponential going - Matforge will help find them. ",7.0,Agent Building Platforms
+primitive,Spring 2026,communication for agents,https://primitive.dev,primitive,B2B; Infrastructure,,4,Unspecified,,Active,Early,Building the communication infrastructure needed for fully autonomous agents,5.0,Agent Infrastructure
+qomplement,Spring 2026,The Agentic ERP for supply chain operations,https://qomplement.com,qomplement,B2B,,7,Unspecified,,Active,Early,"qomplement is the agentic ERP for retail and logistics companies.
+
+Retail and logistics are the industries with the highest volume of transactions in the world. POs, freight invoices, inventory updates, and shipment confirmations. Every single one still requires a person to process it manually. Their only solution has been hiring more people.
+
+Legacy ERPs were built for humans. qomplement is the agentic ERP that cuts 95% of manual work and handles 100x more transactions with the same headcount. We give procurement and operations teams superpowers: automating purchase order intake, vendor onboarding, item master updates, freight order processing, carrier invoicing, three-way matching, and inventory reconciliation.
+
+Already trusted by some of the largest grocery chains and trucking companies in the world. Headquartered in San Francisco.",2.0,Vertical Agent Solutions
+Agentcard,Summer 2026,debit cards for AI agents.,https://agentcard.sh,agentcard,Fintech,Fintech,0,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,Agentcard.sh is a debit card for AI agents. Agents can use Agentcard’s API to issue cards and pay for things online autonomously.,4.0,Agent Infrastructure
+Archal,Summer 2026,The eval platform for autonomous software,https://www.archal.ai/,archal,B2B; Infrastructure,Developer Tools; API; Infrastructure; AI,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Archal lets you test agents and code that touch third-party APIs without hitting the real services. We build working clones of popular SaaS platforms that hold state across requests and behave like the originals, so you catch bugs before your agent does something irreversible in production.",3.0,Agent APIs / Developer Tools
+Care GP,Summer 2026,AI agents to run primary healthcare operations,https://caregp.com.au/,care-gp,Healthcare,SaaS; Healthcare; AI,10,Australia; Oceania,"Sydney, NSW, Australia",Active,Early,Care GP is building AI agents to run operations for primary healthcare clinics,4.0,Vertical Agent Solutions
+Cerenovus,Summer 2026,Aggregate company knowledge and make inferences,https://www.cerenovus.ai/,cerenovus,B2B,AI,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Cerenovus is a company brain. We aggregate every kind of file a company produces — documents, PDFs, emails, Slack messages, spreadsheets, meeting notes — and convert them into a single markdown knowledge graph with native AI-agent integration. A company's information becomes uniformly readable both by humans and by the AI agents working inside the graph.
+
+On top of that foundation, Cerenovus maps the company as a system, drawing connections between the people, processes, and tools that make up real workflows. From that systems map, it infers where operations are inefficient and how to improve them.
+
+In practice, this tool will help executives make better decisions. Whenever a leader has to act on a question — how to restructure a team, whether to keep a vendor, or where handoffs between teams are breaking down — Cerenovus will give them an evidence-backed answer in minutes rather than weeks.
+
+Today, that work is done by consultants, by internal analysts, or by the executive asking around informally. Each of those approaches is slow, partial, and goes stale the moment it is delivered. Cerenovus produces the same answers faster, at a fraction of the cost, and keeps them live as the company evolves.",4.0,Other / Uncategorized
+Codag,Summer 2026,Systems log compression for agents.,https://codag.ai/,codag,B2B; Infrastructure,Developer Tools,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,,2.0,Agent APIs / Developer Tools
+Context.dev,Summer 2026,We give AI agents realtime web context.,https://context.dev,contextdev,B2B; Infrastructure,B2B; APIs,1,United States of America; America / Canada,"New York City, NY, USA",Active,Early,"Context.dev provides AI agents and software products with realtime web context at scale through a single API layer. 
+
+We help developers build smarter agents & products that depend on accurate, fresh web data.
+
+If you need structured data from the internet, you need Context.dev
+
+Proud to power agentic products at Mintlify, Super, Vizzy, Klarna, and 250 other companies. ",6.0,Agent Building Platforms
+Glen,Summer 2026,Shared learning for AI Agents,https://www.tryglen.com/,glen,B2B; Productivity,Artificial Intelligence; Generative AI; B2B,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"What your best people know, every agent in your org can use. Glen picks it up as the work happens, nothing to write down, nothing to maintain, and it never walks out the door. A day-one hire's agent runs on the same judgment as your most senior person's.",4.0,Other / Uncategorized
+Mireye,Summer 2026,Infrastructure for Physical World AI Agents,https://www.mireye.com/,mireye,B2B; Infrastructure,Artificial Intelligence; Geographic Information System; Location-based,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"AI agents are starting to act in the real world, but they can't reliably understand it. 
+
+Geospatial data is complex, fragmented, and unstructured. Ask a model a specific question about a specific place and it guesses. Our API and MCP give agents cited answers about any location.
+
+Our mission is to index every inch of the earth, and make it as queryable as the web.",4.0,Agent Infrastructure
+Pango,Summer 2026,Agentic OS for e-commerce operations,https://pango.ai/,pango,B2B; Retail,Logistics; E-commerce; Retail; AI,5,Sweden; Europe; Remote; Partly Remote,"Stockholm, Stockholm County, Sweden",Active,Early,"Autonomous digital employee that runs back-office operations for e-commerce companies: deliveries, tracking, returns, transport and CS.",3.0,Vertical Agent Solutions
+RealPact,Summer 2026,AI-native OS for Real Estate Brokerages,https://realpact.ai,realpact,Real Estate and Construction; Housing and Real Estate,Artificial Intelligence; Real Estate; Enterprise Software,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"RealPact builds AI agents that handle the paperwork behind real estate transactions. They find property records like deeds, tax records, permits, parcel data, and MLS information, then use that data to fill out contracts, organize documents, track deadlines, and help brokerages close deals faster.
+
+We currently sell to brokerages in New Hampshire and are expanding quickly.",5.0,AI-Native Vertical Software
+Rex,Summer 2026,AI Operations Partner for Enterprise Order to Cash,https://www.rex.inc,rex-inc,B2B; Finance and Accounting,B2B; Enterprise Software; AI,2,United Kingdom; Europe,"London, United Kingdom",Active,Early,"Rex is an AI-native service for order to cash. We replace people-heavy operations with AI agents that continuously manage invoices, customers and exceptions.
+
+Order to cash is a $60B outsourced function because the work is too messy for traditional automation. Every customer has different context, exceptions do not follow clean rules, and the next step is often buried in emails, portals, handoffs, or someone’s memory. Rex agents run continuously in the background and resolve work to SLA standards so cash keeps moving. We're live with pre-IPO tech companies, managing  >$500m in receivables from F100 companies, cutting manual follow-up cycles from weeks to hours.
+
+We founded Rex after spending four years building Sequence, an a16z-backed finance ops platform, from zero to Series A — where we saw firsthand that at-scale, O2C still runs on manual labour.
+
+Rex is the #1 winner of the Vercel AI Accelerator out of 2,500 teams, selected by Guillermo Rauch and leaders from OpenAI, Anthropic, Browserbase and more.",5.0,Vertical Agent Solutions
+machine0,Summer 2026,Persistent & powerful cloud VMs from your CLI,https://machine0.io,machine0,B2B; Infrastructure,Developer Tools; Cloud Computing,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"machine0 is a CLI that lets you create, provision, and snapshot cloud VMs. `machine0 new my-vm` spins up a VM with dedicated CPU, RAM, and optional GPUs, plus a static IP and HTTPS endpoint. The tools agents need (e.g. Node, Python, Docker) and the agents themselves (e.g. Claude Code, Codex, OpenClaw, Hermes) come pre-installed. 99.99% VM uptime SLA across four regions.
+
+Agent workloads are moving from ephemeral to always-on. A coding agent debugging a complex issue runs 4-8 hours. OpenClaw runs 24/7. machine0 is the environment in which these agents run.",2.0,Agent APIs / Developer Tools
+10x Science,Winter 2026,The AI-native platform for next-generation protein characterization.,https://10xscience.com,10x-science,B2B,SaaS; B2B; Biotech; AI,3,United States of America; America / Canada; Remote; Partly Remote,"San Francisco, CA, USA",Active,Early,"10x Science develops frontier AI models with deep memory to redefine how scientists understand and engineer biology across the life sciences, starting with drug development.
+
+AI-powered drug discovery is flooding the pipeline with new candidates faster than ever. But before any of them can advance to the clinic, scientists must deeply characterize the protein therapeutic to understand whether it will work. Today, that process takes months of manual, error-prone analysis that cannot keep pace with discovery. Our AI-native platform automates it, giving drug developers the confidence to advance the right candidates and stop the wrong ones early.
+
+We have strong commercial traction with enterprise pharma customers. Our founding team built the field of next-generation protein characterization out of Carolyn Bertozzi's Nobel laureate lab at Stanford. Collectively, we have 18+ years of collective domain expertise, 47+ scientific publications, and a 2x YC Founder. We move at the highest velocity and are positioned to lead the next generation of modern AI development in the life sciences. ",2.0,AI-Native Vertical Software
+21st,Winter 2026,Infrastructure and UI building blocks for the agentic internet,https://21st.dev,21st,"B2B; Engineering, Product and Design",,3,United States of America; America / Canada; Remote; Partly Remote,"San Francisco, CA, USA",Active,Early,"21st.dev is the largest React component registry for AI applications, used by 2M developers (370K MAU).
+We provide the building blocks to create AI agents and agent-powered apps: UI components, agent templates, and an SDK with built-in UI, tools, memory, observability, and managed infrastructure.",6.0,Agent Infrastructure
+Agentic Fabriq,Winter 2026,Okta for Agents.,https://www.agenticfabriq.com,agentic-fabriq,B2B; Security,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Agentic Fabriq is the single control plane for data permissioning throughout your entire organization across your AI and employees. Through Fabriq, any employee can tap into AI/agents with exactly the data and tools they're cleared to use by an admin. Fabriq can be used internally with employees or externally for customers while handling the auth + integrations + permissions securely for you.",4.0,Agent Infrastructure
+Approxima,Winter 2026,Your software should build itself.,https://approxima.ai,approxima,"B2B; Engineering, Product and Design",Enterprise Software; Infrastructure; AI,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Human-assisted development should be for novel ideation, not routine maintenance, bug fixes or incremental updates. Approxima is bringing you that future with agents that can scope work, code, validate their fixes end-to-end in sandbox environments and merge to production. Book a demo: https://calendly.com/ashish-selvaraj/approxima",2.0,Agent Building Platforms
+Ashr,Winter 2026,Automated Multi-Modal Testing for Agents,https://ashr.io,ashr,"B2B; Engineering, Product and Design",,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Ashr is a fully contained test and evals platform that improves AI agents by ensuring accuracy and quality across a wide range of user journeys through your product.
+
+Ashr generates user journeys through your agents’ tool calls, results, and questions. We don’t generate one off tests, we generate large amounts of authentic user stories through your product, and pick up on errors, inconsistencies, and failures that would otherwise take hours of manual testing or get caught by a customer. We also work to ensure agent response quality in line with your business goals by offering custom evaluation metrics.
+
+Ashr works with voice, text, automated website generation, image, file generation, and multimodal. We’re also willing to generate custom input types or make modifications for anyone interested. Currently, we integrate as an SDK, and are proactively working to make our documentation and resources as accessible and easy to use as possible.",4.0,Agent Infrastructure
+AutoSitu,Winter 2026,AI-native workspace for development plan reviews,https://autositu.com/,autositu,B2B; Legal,,2,Unspecified,,Active,Early,"At AutoSitu, we’re building coordinated AI agents that live inside cities’ cross-department development review workflows—doing the heavy lifting, escalating judgment calls, and letting staff focus where human expertise actually matters. AutoSitu provides expert-level guidance and catch issues in minutes, helping cities and design firms/developers navigate an increasingly complex and fragmented regulatory environment. We serve as a strategic partner to forward-thinking public agencies and design teams across the country and are backed by Y Combinator (W26).",5.0,Agent Building Platforms
+Avoice,Winter 2026,Harvey for Architecture,https://avoice.co/,avoice,B2B,,4,Remote; Partly Remote,,Active,Early,"Avoice is an AI-native workspace for architecture firms that automates the non-design work that takes time away from design. The platform uses AI agents that understand drawings, specifications, schedules, materials, codes, and research. Today, firms using Avoice manage over $300M in active projects on the platform.
+
+Architecture is a massive market ($300B+) but a deeply underserved one: highly fragmented, dominated by small firms, and reliant on legacy tools that require heavy customization. AI creates a unique opportunity to deliver firm-specific automation at scale, and Avoice brings these workflows into become the operating system for architectural practice.",5.0,AI-Native Vertical Software
+Balance,Winter 2026,Full-Stack AI Accounting,https://getbalance.ai,getbalance,B2B; Finance and Accounting,,4,United Kingdom; Europe,"London, United Kingdom",Active,Early,"Balance is an AI accounting firm that helps SMBs close their monthly books. Our agents do the work of an in-house finance hire, reconciling books in real time and flagging issues before they become problems.",2.0,Vertical Agent Solutions
+Beacon Health,Winter 2026,AI Employees for Primary Care,https://www.beaconhealth.ai/,beacon-health,Healthcare,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Beacon Health (YC W26) is building AI employees that double revenue for primary care practices while also reducing the total cost of care.
+
+Primary care is the primary source of care for over 200M Americans, but physicians don’t have the bandwidth to manage their patient panels. 
+
+Beacon Health builds AI employees that automate tedious background workflows - preventative screenings, prior authorizations, referrals, and risk adjustment. We handle these workflows from start to finish, directly in their EHR.
+
+We’re on a mission is to bring joy back to primary care.",2.0,AI-Native Vertical Software
+BeeSafe AI,Winter 2026,Frontier AI Defenses for Social Engineering Attacks,https://beesafe.ai/,beesafe-ai,B2B; Security,,3,Unspecified,,Active,Early,"BeeSafe AI is building the frontier model layer for social engineering defense. Cyberattacks have moved from code to conversation: attackers now use AI to carry out long-term, trust-based manipulation across SMS, voice, email, and social platforms, often inside encrypted channels where defenders cannot see, detect, or stop them.
+
+BeeSafe changes that by deploying undercover AI agents that engage attackers directly, expose hidden infrastructure, and convert live adversarial conversations into actionable intelligence. Each engagement adds to BeeSafe's proprietary dataset of real attacker behavior and trains foundational models that continually learn about counter-persuasion, deception, and manipulation in the wild.
+
+BeeSafe is starting in financial crime, where banks already value our data against Authorized Push Payment (APP) fraud and money laundering, but the opportunity is far broader. The same data and models that uncover mule networks today can protect consumers, secure enterprises, and strengthen governments against the next generation of AI-powered social engineering attacks tomorrow.",5.0,Agent Building Platforms
+Canary,Winter 2026,The first AI QA engineer that understands your code,https://www.runcanary.ai,canary,"B2B; Engineering, Product and Design",,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"AI coding tools have made developers 100x faster but customer-facing incidents are up 43% YoY, QA hasn't kept up. Canary is the first AI QA engineer that understands your codebase. Instead of relying on flaky DOM scraping or screenshot analysis, Canary reads your source code directly to understand developer intent and catch broken user flows before they hit production. Engineering teams go from weeks of manual testing to 90%+ coverage in days. Built by a team that built coding agents at Windsurf, Cognition and Google.
+",2.0,Vertical Agent Solutions
+Captain,Winter 2026,Give AI agents accurate knowledge search that scales,https://runcaptain.com,captain,B2B; Infrastructure,B2B; API; Data Engineering; Infrastructure,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Captain delivers the most accurate file search engine built for AI agents. We’ll index data from the sources folks already use like S3, SharePoint, and Google Drive, and easily scale multimodal, petabyte-level content search. We’re the Snowflake for Unstructured Data.
+
+Captain tops the Open-RAG-Benchmark with over 20% higher accuracy than standard RAG pipelines. We achieve this through robust data processing techniques like embedding normalization across modalities, ensuring that representations cluster by semantic content rather than data type.",4.0,Agent APIs / Developer Tools
+Cardboard,Winter 2026,Agentic video editor,https://usecardboard.com,cardboard,B2B,,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Cardboard is an agentic video editor for growth/marketing teams and serious creators who need to ship videos consistently. Instead of agencies, long timelines, and infinite review cycles, teams give cardboard a footage + a goal (“3 variants”, “30s hook”, “testimonials”) to get a strong first cut in minutes on which they can iterate quickly.
+
+Multimodal LLMs can finally reason over footage, and WebGPU/WebCodecs make a real NLE possible in the browser. For the first time, an “AI director” inside a professional editor can be a reality.
+
+We have to build two hard things at once: a high-performance editor in the browser and an agentic editor that is reliable for production use cases. Most startups do one; incumbents can’t rebuild their stack without breaking everything.
+
+Saksham and Ishan met in school and have known each other since 15 years. Saksham was Co-founder/CTO of Iterate AI (backed by EF) and posts content on social media; Ishan has spent ~5yr building memory-heavy, performance-critical browser apps at HackerRank (S11) and deeply understands browsers. He has built Hotspoter (5M+ downloads) when he was 14.
+
+Together, we’re unusually suited to build the editor core others avoid.
+
+Video is becoming the default distribution channel, and the team that iterates fastest compounds attention. Cardboard becomes the default workspace for video production, the way Canva/Figma became the workspace for design - because it’s collaborative, fast, and does the tedious parts for you.",2.0,Agent Building Platforms
+Cardinal,Winter 2026,AI Platform for Precision Outbound,https://trycardinal.ai/,trycardinal-ai,B2B,,0,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Hey YC! We're Devi and Jianna - the founders of Cardinal.
+
+TL;DR: Cardinal is the AI platform for precision outbound. We run outbound for 40+ YC companies, like Mintlify, Greptile, and Luminai.
+
+The Problem
+
+“Spray and Pray” outbound is dead. The best teams at outbound do it with extreme precision. Finding things in common with your customers, staying in touch with them through their content, mapping inbound from signups and ads, tracking website visitors, monitoring various signals, etc. This sounds great in theory, but in reality involves stringing together 10+ tools and hiring a GTM engineer.
+
+That’s where Cardinal comes in.
+
+Cardinal is an AI platform for precision outbound. Our agents can create workflows that normally require the work of fulltime GTM engineers.
+
+If you're a founder or sales leader looking to bring AI into your sales org, would love to chat!",2.0,Agent Infrastructure
+CellType,Winter 2026,The agentic drug company. We simulate human biology.,https://www.celltype.com,celltype,Healthcare; Drug Discovery and Delivery,,2,United States of America; America / Canada,"New York City, NY, USA",Active,Early,"CellType is building an agentic drug company. AI agents that run the full drug discovery pipeline on top of biological foundation models that simulate human biology. Our core technology, developed with Google DeepMind, has already discovered and validated a new cancer treatment signal. We’re working with Top 10 pharma.",6.0,Agent Building Platforms
+Chamber,Winter 2026,The AIOps Agent for ML Teams,https://www.usechamber.io,chamber,B2B; Infrastructure,,4,United States of America; America / Canada,"Seattle, WA, USA",Active,Early,"Chamber puts your AI infrastructure on autopilot, and saves your machine learning engineers hours of manual effort. Our agents continually monitor, detects failures, provide root-cause analysis, resolve issues, and optimize AI workloads and scale across clouds. It operates like an autonomous infrastructure team, helping save your research and engineers hours each day, and debugging workload performance issues. Your ML teams move faster, infra waste drops, and GPU bottlenecks disappear.",3.0,Agent Infrastructure
+Chasi,Winter 2026,AI Revenue Engine for the Equipment Industry ,https://chasi.ai/,chasi,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Chasi deploys AI agents that help equipment dealers sell more, respond faster, and maximize fleet utilization - 24/7.
+
+One-third of the cost to build and maintain the physical world goes to equipment, yet fleet utilization across the industry often sits below 60%. Billions in assets sit idle while dealers drown in phone calls, emails, and manual data entry. Missed quotes, slow follow-ups, and disconnected systems mean lost revenue every day.
+
+Chasi plugs into a dealer's existing stack to deploy AI agents that handle sales, rentals, and service requests around the clock. The result: faster response times, higher utilization, and stronger margins, without adding headcount. We automate the busywork so teams can focus on what actually grows the business: customer relationships.
+
+Akash Pavan and Sarman Aulakh have built tractors, race cars, and robots, and previously led AI deployments at Tesla, Boeing, and Cummins, where they saw firsthand how much operational value gets left on the table in equipment-heavy industries. Chasi is live across equipment businesses in the US and Europe. ",4.0,Agent Building Platforms
+ClaimGlide,Winter 2026,AI automated prior-auths for private medical practices,https://claimglide.com/,claimglide,Healthcare; Healthcare Services,Digital Health; Healthcare; AI; AI Assistant,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We automate the entire end-to-end prior-authorization process for private practices for cheaper, and more accurately than they're doing today.",2.0,AI-Native Vertical Software
+Compresr,Winter 2026,LLM context compression for better accuracy,https://compresr.ai,compresr,B2B; Infrastructure,,4,Unspecified,,Active,Early,Compresr provides an API that compresses LLM context without losing what matters. It’s a drop-in for agents and RAG that cuts token costs and improves accuracy.,2.0,Agent APIs / Developer Tools
+Copperlane,Winter 2026,Agentic Mortgage Origination,https://www.copperlane.ai,copperlane,Fintech; Credit and Lending,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Copperlane helps mortgage lenders accelerate the loan process and reduce mistakes in an application. We use AI agents to understand an applicant's profile, verify their documents, and complete initial underwriting tasks.",6.0,Other / Uncategorized
+Corelayer,Winter 2026,"AI on-call engineer for data-heavy, regulated industries",https://www.corelayer.com,corelayer,"B2B; Engineering, Product and Design",Artificial Intelligence; Developer Tools; B2B; Enterprise Software,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Corelayer is the AI-native platform for production software support, built for data-heavy, regulated industries like finance and healthcare. It continuously monitors alerts, logs, infrastructure, and underlying data for issues and uses agents to debug and suggest fixes.
+
+We're helping teams at companies ranging from growth-stage fintechs to S&P 500 financial institutions spend less time on support and more on high-leverage work.",3.0,Agent Infrastructure
+Corvera,Winter 2026,The context layer for AI-native CPG brands,https://www.corvera.ai/,corvera,B2B; Operations,Artificial Intelligence; SaaS; Consumer; B2B; Data Engineering,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Corvera (YC W26) is the context layer for AI-native CPG brands. We help brands unlock the full potential of AI by making their unified data legible to any AI tool via MCP. 
+
+As of mid-March 2026, we scaled from $0 to $33k in MRR in 4 weeks, are serving 12 brands, and are growing 130% week-on-week.
+
+With Corvera in place, brands can enable anyone in their organization to:
+- Rapidly deploy AI agents via tools such as Claude and ChatGPT,
+- Build dashboards and apps using Cursor and Lovable, and
+- Automate workflows across the entire business, from category management to supply chain.
+
+All in a secure, audit-logged, and access-controlled environment, without the need for a team of data engineers or AI specialists, in a simple plug-and-play solution.
+
+We're founded by Chris (2x Founder; ex-CEO at Better Nature; Forbes 30U30), Dirk (ex-Google Data & AI Lead), and Matthew (ex-Head of Product at Rosemark; Princeton MEng in CS).
+
+To-date, we’ve raised $6.2M and are backed by YC, firstminute capital, 6 Degrees Capital, 20VC, Rebel Fund, Duke Capital Partners, and more. Our ICP are omnichannel retail-focused CPG brands at the $100M+ revenue inflection point.
+
+Our mission is bold: to enable the next generation of unicorn CPG brands to be run by teams of less than 10 people. 
+
+Our vision is even bolder: to be the system of intelligence for the $5.4T global CPG industry.
+
+Visit www.corvera.ai to learn more!",5.0,Vertical Agent Solutions
+Emdash,Winter 2026,Open-source Agentic Development Environment,https://emdash.sh,emdash,B2B; Productivity,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Agent-first development environment. Emdash enables engineering teams to develop software faster, by running multiple coding agents in parallel. We're an open-source and provider-agnostic desktop application.",4.0,Vertical Agent Solutions
+End Close,Winter 2026,AI powered reconciliation for high-volume payments companies,https://endclose.com,end-close,B2B; Finance and Accounting,,2,Unspecified,,Active,Early,"End Close builds automatic reconciliation for payments companies like fintechs, marketplaces, banks and payroll companies. Reconciliation helps companies track every dollar and resolve every exception, ensuring they have no money loss, can report audit ready financials, and stay compliant.
+
+Sean (CEO) spent the last 6 years building the reconciliation org at Modern Treasury (S18), processing a trillion dollars in payments across 40 banks with 99.995% automation. Fast growing companies like Modern Treasury are forced to build a solution in-house or buy a legacy solution. End Close provides a modern reconciliation system that works with a company's existing stack and is managed by AI agents.
+
+Exception handling is where 99% of the manual work happens today, payment ops teams spend hours gathering context across various data sources to investigate each ticket. End Close provides an AI ops agent that connects to a company's data warehouse, invoicing platform and payment processors to triage and resolve issues without human intervention.
+
+Legacy providers only provide reconciliation for month end close applications. End Close continuously reconciles with developer friendly APIs, allowing teams to integrate real time payments data within their products to create product experiences for customers like faster balance top-ups, instant trading etc. 
+
+New payment rails and agent-to-agent payments are increasing online transaction volumes, making reconciliation a growing challenge for companies. David (CTO and 2nd time YC founder) most recently built these kinds of high-scale ingestion pipelines when starting and leading error tracking at PostHog (W20), the fastest growing product in the company's history.",4.0,Agent Building Platforms
+Fed10,Winter 2026,AI Agents for Government Affairs,https://www.fed10.ai,fed10,B2B; Legal,,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Fed10 is a legislative consulting firm staffed by AI agents. 
+
+We monitor every bill across the U.S., flag threats to your business, and deliver actionable insights — the same work a $500/hr policy consultant does, but in seconds instead of days.
+
+Built by three ex-lobbyists who passed legislation together.",4.0,Agent Infrastructure
+Fenrock AI,Winter 2026,AI agents for banking back office,https://fenrock.ai/,fenrock-ai,Fintech; Banking and Exchange,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We're building the Harvey for traditional financial services, starting with compliance use cases for small- to mid-sized banks in the US.
+
+Specialized AI agents for banks to 10x back office functions, which helps them pass regulatory exams and improve their efficiency ratios - the top 2 things every bank board cares about.
+
+",4.0,Vertical Agent Solutions
+Fixture,Winter 2026,An AI-first CRM built for Startups,https://fixture.app,fixture,B2B; Sales,,5,Remote; Partly Remote,,Active,Early,"Fixture is an AI-native CRM built for startups. It integrates with all the tools you use to communicate with customers, tracks marketing channels (e.g. website traffic), and pulls everything into a single go-to-market context store. Our AI agents proactively help you move your deals forward, and you can use Fixture from our web UI or any of your favorite AI tools (e.g. Claude Code). ",5.0,AI-Native Vertical Software
+FullSeam,Winter 2026,AI agents for corporate accounting teams,https://fullseam.com,fullseam,B2B; Finance and Accounting,,3,Remote; Partly Remote,,Active,Early,"FullSeam builds agents for corporate accounting. Our agents replace manual accounting tasks that typically happen outside of our customers’ accounting software, like accounts payable, accounts receivable, and reconciliation.",4.0,Agent Building Platforms
+Glue,Winter 2026,The Interface Design Canvas for AI agents,https://buildwithglue.com,glue,"B2B; Engineering, Product and Design",Developer Tools; Design Tools,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Glue is an open source design editor for AI agents. It gives coding agents an infinite canvas to create new interfaces, iterate on existing ones, and turn those changes into production-ready code all in real time.
+
+The rise of coding agents is collapsing EPD into one role: builders. This new paradigm means design and engineering can now converge to a single workflow. Builders no longer want static mockups in one tool, and implementation in another.
+
+Glue is a collaborative workspace where builders and agents can create new components, iterate on existing interfaces, and implement as code. The same tight feedback loop that once made Figma powerful for designers is now built for builders and their armies of agents. Being open source allows us to penetrate workflows at zero cost and build trust quickly.
+
+Right now there are no design tools with AI as the primary user. Existing tools bolt on copilots as an afterthought. Soon, every company will have AI agents building their interfaces. We are building the surface for this workflow.",4.0,Agent Building Platforms
+Grade,Winter 2026,API for performance-based payroll,https://usegrade.com,grade,Fintech,Fintech; Payments; Payroll; AI,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Grade is the API for performance-based payroll. Think of us like Deel or Gusto, but our payouts are for work completed, not hours. Companies use Grade to pay AI agents and contractors based on results: tasks completed, targets hit, work delivered. We handle compliance, tax reporting, and global payouts.",4.0,Agent Infrastructure
+Hex Security,Winter 2026,Agentic Offensive Security at Scale,https://hex.co?utm_source=bookface&utm_medium=referral&utm_campaign=hex-security-profile,hex-security,B2B; Security,,7,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Hex Security builds AI agents that run continuous penetration tests against your apps and infrastructure. Instead of a once-a-year penetration test, Hex Security's agents works 24/7 to find and verify critical vulnerabilities so you can prevent them before attackers.",6.0,Agent Infrastructure
+IncidentFox,Winter 2026,"AI SRE agent that triages, coordinates, and fixes production incidents",https://incidentfox.ai,brownie,B2B; Infrastructure,AIOps; Artificial Intelligence; Developer Tools,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,AI SRE agents that automatically learn each customer’s system so they work just like an in-house engineer.,2.0,Agent APIs / Developer Tools
+Lance,Winter 2026,AI Agents That Run Hotel Operations.,https://www.lance.live,lance,B2B,,10,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Autonomous AI agents that answer calls, close sales, and run operations, so your team can focus on guests. Trusted by some of the top hotel groups in the US, supporting 50+ hotels across brands like Marriott, Hilton, and Hyatt
+
+Built on advanced Computer Use Agent technology, Lance agents can navigate your existing hotel software, make real-time decisions, and handle complex multi-step tasks.",5.0,Agent Infrastructure
+LegalOS,Winter 2026,The AI-Native Immigration Law Firm,https://www.legalos.ai,legalos,B2B; Legal,,3,United States of America; America / Canada; Remote; Fully Remote,"San Francisco, CA, USA; Remote",Active,Early,"LegalOS is an AI-native immigration law firm that combines cutting-edge technology with 40+ years of legal expertise.
+
+We’ve studied 12,000 successful petitions to design our process - which allows us to deliver top-quality visa applications in as quickly as 48 hours. Our specialized AI agents draft petition narratives, compile evidence, and anticipate USCIS objections - work that traditionally takes attorneys weeks, if not months.
+
+Every case is reviewed and signed by licensed immigration attorneys with 40+ years of experience, so companies get both speed and reliability. We support O-1, H-1B, L-1A, L-1B, TN, EB-1A, EB-1C, and EB-2 NIW petitions.
+
+Our unique approach works. We’ve filed dozens of visa applications and have a 100% approval rate so far.
+
+The U.S. processes 1M+ work visas annually—a market where incumbents still operate on fax machines, email, and 1990s case management software. We're building the modern immigration law firm.",5.0,AI-Native Vertical Software
+Mango Medical,Winter 2026,Foundation models for planning orthopedic surgery,https://mangomedical.io,mango-medical-inc,Healthcare; Healthcare IT,,3,Unspecified,,Active,Early,Mango Medical builds agentic surgical planning AI for orthopedic surgery. We deliver surgeon-ready plans in minutes instead of days. 8-figure LOI from a top orthopedic company. Pursuing FDA 510(k) clearance. We're building a future where every surgery follows a personalized plan.,2.0,Vertical Agent Solutions
+Maven,Winter 2026,Payments Infrastructure for Voice Agents,https://trymaven.com,maven,B2B; Infrastructure,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We enable AI voice agents to collect payments over the phone through a single API call, handling card processing and PCI compliance across all payment gateways",2.0,Agent Infrastructure
+MochaCare,Winter 2026,Agentic Management Service for Care Organizations,https://www.mochacare.com/,mochacare,B2B; Operations,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"MochaCare is an agentic management service for care organizations. We handle hiring, scheduling, and client intake end-to-end so our partners can focus on growth.",2.0,Other / Uncategorized
+Moda,Winter 2026,The monitoring layer your AI agents need.,https://moda.dev,moda,B2B; Infrastructure,,5,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Moda is the reliability & monitoring layer for agents. It surfaces patterns across agent hallucinations, laziness, forgetfulness, and tool call failures. While also providing analytics on user frustration, net promoter score, retention, and churn rates.
+
+In the next 10 years, with more AI agents spawning and trying to get PMF, developing an agent that actually works for users is critical. Everyone has access to the same models, thus the ones that win on a product level will be the ones who learn fastest from real usage. Moda is that learning layer.",4.0,Agent Infrastructure
+OpenSpec,Winter 2026,Plan mode for complex features,http://openspec.dev,openspec,B2B,,,Unspecified,,Active,Early,"OpenSpec is an open-source, spec-driven framework. We help developers plan complex features by creating lightweight spec documents that serve as durable context for their coding agents.
+
+With 20k+ GitHub stars, we’re one of the leading spec-driven frameworks, used by thousands of developers and teams to plan and ship with the coding agent of their choice.
+
+Our philosophy is simple: keep planning lightweight and iterative, and match how software actually gets built, messy, evolving, and real, without dragging teams into rigid, bureaucratic workflows.",2.0,Agent APIs / Developer Tools
+Orthogonal,Winter 2026,Agentic Payments for APIs,https://orthogonal.com,orthogonal,B2B; Infrastructure,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"APIs weren't built for agents. Orthogonal fixes that. We enable agentic payments so any agent can instantly discover, access, and pay for hundreds of APIs. No subscriptions, no sales calls, just pay per use. API providers list once and get paid every time an agent calls their API.",4.0,Agent Infrastructure
+Overshoot,Winter 2026,AI Infra for real-time vision applications,https://overshoot.ai,overshoot,B2B,,5,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Overshoot makes it easy for developers to build and run real-time vision applications.
+
+AI can see and understand the physical world. This unlocks new applications in physical security, safety, gaming, robotics and general consumer products. Soon, video agents will watch your home and your pet when you’re away. 
+
+However, existing platforms make it painful for developers to build these real-time applications. Slow inference. Limited model availability. Break at scale. 
+
+Overshoot solves this.
+
+Today, 300+ developers connect live video feeds to the largest collection of Vision Language Models with 3 lines of code. And get responses in less than 200ms. 10x faster than any existing inference platform. Zero infra headache. 
+
+Our moat is focus. Image and Video are fundamentally different modalities from text. By focusing on them, we are able to make strong technical leaps from codec, streaming protocols to inference engines.
+
+Younes and Zakaria are cousins. Zakaria graduated top of his class at LSE and MIT, and later built low-latency high-throughput pricing systems (surge) at Uber and inference engines at Meta. He previously built and sold a software product and won several prominent AI hackathons. Younes was a founding engineer at Cosmonio (later acquired by Intel). He built a training and serving Computer Vision platform from scratch. He witnessed firsthand customers abandoning traditional Computer Vision because it lacked the “general” intelligence LLMs have today. Together we’ve shipped large-scale systems and know where they break.",2.0,Agent Infrastructure
+Patientdesk.ai,Winter 2026,AI front & back office agent for dental practices ,https://patientdesk.ai/,patientdeskai,Healthcare; Healthcare IT,,5,Unspecified,,Active,Early,"Patientdesk is an AI bookings system that helps healthcare practices make more money. We do this by handling bookings, payments, and insurance to fill up a provider's calendar with high value appointments. ",2.0,Agent Infrastructure
+Payna,Winter 2026, AI Licensing Agent for Regulated Industries,https://payna.com/,payna,B2B; Finance and Accounting,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Payna is building the AI licensing agent for regulated companies. We automate the filings, renewals, amendments, and regulator follow ups required to get licensed and stay licensed across jurisdictions, so teams no longer have to manage compliance through spreadsheets, email threads, and expensive outside firms. Starting with financial services categories like lending, debt collection, and money transmission, Payna helps companies move faster, stay compliant, and scale without adding compliance headcount linearly.",2.0,Agent Building Platforms
+Perfectly,Winter 2026,The AI-native Recruiting OS,https://www.perfectly.so/,perfectly,B2B,,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Perfectly is the first AI-native Recruiting OS.
+
+Since starting YC, we’re already helping top startups like Giga, Corgi, LlamaIndex, Porter, and dozens more hire faster.
+
+We’re seeing:
+-> 4× faster hiring
+-> 10× candidate volume
+-> 2× higher interview pass rates
+
+Behind the scenes, it’s even more impressive:
+-> 20x higher recruiting efficiency: from 20 hours to 1 hour
+-> 250% higher candidate interview retention
+
+We automate the entire recruiting function: sourcing, outreach, screening, and qualification. Interview ready candidates just show up in Slack. 
+
+We recently launched our recruiting agent Paul that provides each candidate white glove treatment so they're closed even before your offer call
+
+Hiring should work like a recommendation system.
+
+Learn more now at perfectly.so
+",3.0,AI-Native Vertical Software
+Pollen,Winter 2026,AI agents that automate customer success,https://www.pollen.cx/,pollen,B2B; Operations,,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Pollen is building AI agents that autonomously improve retention. Pollen monitors every customer account to detect back-tested churn and upsell signals by connecting to your communications, support tickets, product usage, and CRM. Then, Pollen tells your team exactly which accounts need attention today and decides what to do next.",4.0,Agent Building Platforms
+Pollinate,Winter 2026,AI Agents for the supply chain.,https://www.pollinate.tech/,pollinate,B2B; Supply Chain and Logistics,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Supply chains still run on spreadsheets and inboxes because ERPs are rigid and the data is messy. We're solving this problem by building an ontology where agents can operate and provide outcomes for our customers.
+
+We start with procurement, by automating three-way match: extracting supplier invoices from email and matching them to the correct PO and receipt across ERPs.
+
+Learn more at pollinate.tech",4.0,Agent Building Platforms
+Polymath,Winter 2026,Simulation environments to train & evaluate long-horizon AI agents,https://polymathlabs.ai/,polymath,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We’re heading towards a future where AI agents will be able to perform useful work over long horizons, with little or no human supervision. To increase the reliability, performance, and safety of autonomous agents, they must be trained in simulation environments that reflect the real world. Polymath builds simulated worlds for agents to practice and learn through experience.
+
+We're a team of researchers and engineers from UC Berkeley, Hume AI, Plaid, and Amazon. We have years of experience post-training frontier models in industry, and building large scale data systems. Polymath is backed by Y Combinator.",7.0,Agent Infrastructure
+Polymorph,Winter 2026,Turn consumer products into continuously improving experiments,https://usepolymorph.com/,polymorph,B2B,,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Polymorph turns product surfaces into continuously improving experiments. 
+
+User journeys branch into thousands of paths, we put an agent on each one.
+
+They already support over 6M users across our customers, with some seeing 3.6x lift in conversion rates after using Polymorph.
+
+Team has extensive startup, AI, and math backgrounds: 
+- built out large-scale ML infrastructure at Scale AI, Meta ads
+- founding engineer at a unicorn
+- ex-AWS Bedrock / Twitch ads engineering
+- IMO & IOI medalists",2.0,Other / Uncategorized
+Proximitty,Winter 2026,AI operating system for commercial loans,https://proximitty.ai,proximitty,Fintech; Credit and Lending,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Proximitty is the AI operating system for commercial loans - we build regulator-grade AI agents that ingest and parse documents, spread financials, automate loan operations and track covenants.
+
+We help FDIC-insured banks and fintechs underwrite faster and scale their loan books without scaling costs.",4.0,AI-Native Vertical Software
+Reframe,Winter 2026,"AI-native, hardware procurement marketplace",http://usereframe.ai,usereframe,"B2B; Engineering, Product and Design",,1,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Reframe is the only AI-native marketplace for hardware teams to procure both COTS and custom manufactured components. We have access to trusted suppliers that have made parts for the most reliable hardware products that people use today (iPhones, Teslas, and more). We use Agents to automate end-to-end procurement so that hardware teams can scale while remaining lean.",3.0,AI-Native Vertical Software
+Remix,Winter 2026,Social media content auto-generated with your existing data,https://remix.re,remix-3,Consumer,,0,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Remix is the easiest way to create content with AI. Connect your accounts, drop in photos, voice notes, or messages, and Remix instantly creates posts in your style: articles, tweets, carousels, short-form videos, even content riffing on the latest trending formats. Chat with 100s of parallel AI agents that handle everything from picking your best photos to writing copy to applying edits, all at once.
+
+Instagram was the easiest way to create photos on mobile. Remix is the easiest way to create everything else. Try it for yourself. Download the app and we'll instantly generate content from your LinkedIn and Twitter.",4.0,Agent Building Platforms
+Ressl AI,Winter 2026,AI Workers for Field Services,https://ressl.ai,ressl-ai,B2B,,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We automate the back office so field crews can focus on the actual work.
+
+Trades businesses (HVAC, plumbing, electrical, collision repair, roofing) run on legacy software and ""glue"" employees: people whose entire job is clicking through systems, copy-pasting between tools, and managing inbound volume across channels. A collision shop has one person generating estimates in CCCOne, another chasing parts vendors, another answering calls and Yelp messages, another doing invoices in QuickBooks. None of that requires a human.
+
+We build proactive background agents that run these operations autonomously -- quoting, estimating, procurement, insurance coordination, scheduling, follow-ups -- on top of the software these businesses already own. 
+
+We started as an AI consulting firm talking to businesses across every industry. After a month, the pattern was obvious - trades and field services had the most ""glue work"" and the least tech sophistication to solve it themselves. Every shop we walked into had 2–4 people doing work that software should be delivering as an outcome, not just enabling.
+
+Our GTM is direct to operators and through PE-backed roll-ups, who are actively looking for margin improvements across their portfolio companies. If this is of interest, please reach out arushi@ressl.ai",4.0,Agent Building Platforms
+Rhizome AI,Winter 2026,Agent Platform for Life Sciences,https://rhizomeai.com/,rhizome-ai,B2B,,1,United States of America; America / Canada; Remote; Fully Remote,"New York City, NY, USA; Remote",Active,Early,"It takes 500,000 days of office work to bring a drug to market. We want to make it 5. To get there, we need agents doing most of the work. 
+
+Today, our research agent is the best way to know what the FDA thinks. Users ask a question and get an answer backed by up to 1,000 documents, where each statement has a citation. 
+
+It’s the best because we have the best retrieval engine. We’ve tuned it on our life science-specific dataset, and we find what others miss.
+
+As more teams use Rhizome, we gain more data on what regulatory professionals actually need, which makes retrieval even better. This flywheel is how we become the retrieval engine that powers all human and agent work in life sciences.
+
+Chetan started his career as a research engineer, but quickly realized he enjoyed building more than research. He joined EvolutionaryScale as their sole founding product engineer, launching their developer-scientist platform and scaling to tens of thousands of users and billions of API calls. He was also #16 at Instabase helping banks with document processing, closing $7m as the technical closer.
+
+Agents can do magical things today, but most in life sciences only use them to edit emails. Agents are missing the context they need to 100x the number of drugs we can bring to market. Rhizome AI is focused on that critical problem.",6.0,Vertical Agent Solutions
+Ritivel,Winter 2026,AI-native platform for Life-Sciences Documentation ,https://www.ritivel.com,ritivel,Healthcare; Healthcare IT,Generative AI; Compliance; Enterprise Software; Regtech; Biotechnology,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Ritivel is an AI-native workspace for regulatory and medical writing teams at life sciences companies. Our AI agents draft CTDs, CSRs, INDs, and BLAs in minutes instead of weeks, helping drugs reach patients faster.
+
+Every month a drug is delayed from reaching the market costs pharma companies ~$45M in lost revenue and more importantly, delays treatment for thousands of patients who need it. Yet regulatory teams are stuck in a painful, months-long process: synthesizing thousands of pages of clinical data, hunting through SharePoint folders for the right documents, chasing colleagues for missing inputs, and manually drafting submissions.
+
+Ritivel deploys AI agents that transform how regulatory teams work. Our agents generate comprehensive first drafts directly in Microsoft Word, following FDA formatting requirements and pulling from your existing clinical data and prior submissions. Every data point includes citations linked back to the original source, so reviewers can verify with one click. Connected to SharePoint and Veeva, our agents automatically source the right documents. Integrated with Outlook, they handle reminder emails and follow-ups automatically.
+
+We're engineers who previously built AI copilots at Microsoft Research. After 50+ conversations with pharma professionals, we discovered the critical bottleneck in regulatory submissions and built Ritivel to solve it. ",5.0,Vertical Agent Solutions
+Robby,Winter 2026,AI agents that grow revenue for home services businesses,https://tryrobby.com,robby,B2B; Productivity,,3,United States of America; America / Canada,"Boston, MA, USA",Active,Early,"Robby is an AI growth engine for home services businesses that uncovers revenue opportunities and collects additional data from every technician visit. Our AI combines customer and third party data to generate dozens of new leads every day, and then arms the technicians with talking points to increase close rates, giving GMs a single command center to manage and drive revenue. We have several paying customers that are each uncovering 6 figures in additional revenue opportunities every week. On our first day of launch, we helped close $40k in new business within an hour.
+
+Our team has spent the last few months riding along with dozens of technicians and shadowing every position in the office to best understand the industry. We're also studying for the EPA 608 exam to become certified technicians ourselves.
+
+Vineet and Feroze have both built critical products and infra at prominent startups (Ironclad, Porter, Affinity, Uber, Cloud Health Systems). Joe previously consulted PE firms on software acquisitions and led home services growth projects at Bain. We all met at Harvard Business School, and dropped out to work on Robby full-time.",4.0,Other / Uncategorized
+Salus,Winter 2026,Guardrails to validate your agent's actions before they execute,https://www.usesalus.ai/,salus,B2B; Infrastructure,Developer Tools; B2B; API; Infrastructure; AI,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Your agent processed a refund without looking up the order ID, costing you thousands. You only found out three hours later from a support ticket. Evals, output scoring, and observability can reduce the likelihood of mistakes like these occurring - but there's no solution that inspects and prevents an action as it’s about to execute. Salus does that.
+
+We’ve built an API that wraps around your agent and checks its actions at run time, blocking incorrect ones and providing immediate feedback to guide retries. Kevin and Vedant were roommates at Stanford, where they both studied computer science. ",2.0,Agent APIs / Developer Tools
+Samora AI,Winter 2026,Multilingual voice agents that outperform humans,https://samora.ai/,samora-ai,B2B,,8,Remote; Partly Remote,,Active,Early,"Samora runs multilingual voice operations for organizations with high-volume calling without requiring engineering teams, call centers, or AI expertise.
+
+Many important tasks still depend on phone calls, including customer support, outreach, follow-ups, screening, and intake. But voice AI often fails in production because real callers interrupt, go off-script, switch languages mid-sentence, and speak in local dialects. Teams also worry about safety and compliance, especially when an agent can accidentally make the wrong promise.
+
+Samora solves this with voice agents that sound local and follow strict rules. Samora agents handle inbound and outbound calls, collect information, and update internal systems like CRMs, ticketing tools, and ATS platforms. When a call becomes sensitive or uncertain, the agent hands off to a human. It can also follow up over WhatsApp, SMS, or email when needed.
+
+With Samora, teams get:
+1. Voice agents that work in real conversations, including dialects and code-switching
+2. Strict safety controls so agents don’t make unauthorized offers, discounts, or promises
+3. Calls that result in completed actions, system updates, and safe human handoff",2.0,Vertical Agent Solutions
+Seeing Systems,Winter 2026,Modular AI-Commanded Drones for Defence,https://www.seeing-systems.com,seeing-systems,Industrials; Defense,Artificial Intelligence; Hardware; Drones; Aerospace,2,United Kingdom; Europe; Remote; Partly Remote,"London, United Kingdom",Active,Early,"We engineer inexpensive, autonomous strike drones designed to operate in the most contested combat environments on Earth!
+
+By combining true hardware modularity with an agentic control system that lowers cognitive load on operators, we enable faster upgrades, broader adoption, and more than 2x reduction in lifecycle cost.
+
+Our customers and partners include the UK Royal Marine Commandos, several other units in the UK, and 4 other NATO forces, and we are currently shipping prototypes for iterative feedback.
+
+Think of us as Anduril, but with worse weather, and better banter.",3.0,Other / Uncategorized
+Sentrial,Winter 2026,Datadog for Agent Reliability,https://sentrial.com/,sentrial,"B2B; Engineering, Product and Design",,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Sentrial is the monitoring platform for AI products in production. 
+
+When your AI product/agent loops indefinitely, hallucinates, or frustrates users, Sentrial detects it in real-time, diagnoses the root cause, and recommends specific fixes. We provide the monitoring, evaluation, and debugging infrastructure that traditional tools weren't built for, so teams iterate based on production reality, not just offline evals.",2.0,Agent Infrastructure
+Shofo,Winter 2026,The World's Largest Video Library,https://shofo.ai/,shofo,B2B; Infrastructure,Artificial Intelligence; Data Labeling; Infrastructure,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We are building the world’s largest video library. We've aggregated billions of videos into a searchable index and use agents to find and label the exact datasets a lab needs on demand.
+
+If a lab needs 100K hours of cooking videos where someone is holding a pan, with reasoning annotations on top, our agents search the index, extract the matching subset, route it through our labeling pipeline, and deliver a custom dataset in days, not months.",2.0,Agent Building Platforms
+Signals,Winter 2026,Proactive AI customer support that engages high-value users,https://www.returnsignals.com,signals,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Proactive AI customer support that engages high-value users. By using LLM’s to engage customers in an authentic way before they reach out to customer support we minimize support tickets, build relationships and deliver upsells. We are the only AI agent on the market with sufficient engagement to be allowed to send iMessages outbound.",4.0,Agent Infrastructure
+Sila,Winter 2026,AI Work Messaging & Collaboration Platform,https://silahq.com,sila,B2B; Productivity,,2,United States of America; America / Canada,"New York City, NY, USA",Active,Early,Sila is an agentic work messaging & collaboration platform where teams and AI work as one. Our mission is to define the standard for how companies will work.,2.0,Agent Building Platforms
+Sitefire,Winter 2026,Marketing suite for the agentic web,https://sitefire.ai,sitefire,B2B; Marketing,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Sitefire (YC W26) helps brands market their products to agents. They create content and tools that get their products discovered and used by AI agents (ChatGPT, OpenClaw). Sitefire identifies which content drives AI visibility, and automatically creates it. The teams using Sitefire execute on-page and off-page actions to deliver measurable top-line growth.",6.0,Agent Building Platforms
+Sponge,Winter 2026,Financial infrastructure for the agent economy,https://paysponge.com/,sponge,B2B,,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Sponge is the easiest way for agents to hold and spend money, and for businesses to sell directly to them.
+
+For agents: Sponge lets agents hold funds and transact autonomously with other agents and businesses using bank accounts, cards, and crypto. Agents can autonomously purchase services such as email, browser use, and premium data without human involvement.
+
+For businesses: Sponge makes it easy to onboard and accept payments from agents without human interaction. Businesses can sell their services directly to agents with a few clicks, no code changes required.",2.0,Agent Infrastructure
+Squid,Winter 2026,AI agents for power grid planning  🦑 ,https://squid.energy,squid,Industrials; Energy,,3,United Kingdom; Europe,"London, United Kingdom",Active,Early,"We believe the electricity grid is the most important machine on Earth. If we want electrification to move fast, the teams planning and operating networks need software that is as modern as the challenge.
+
+Our thesis is simple. Better decisions come from one unified, trusted network model. When everyone works from the same model, planning becomes consistent, assumptions are visible, and progress stops getting lost in spreadsheets and static reports.
+
+Squid is AI powered grid planning in your browser. We have spent years inside National Grid, Octopus Energy, and AWS, building and learning what breaks. Now we are building what we wished existed.",4.0,AI-Native Vertical Software
+Stilta,Winter 2026,Agentic AI for intellectual property,https://stilta.com,stilta,B2B,,4,Unspecified,,Active,Early,"Stilta builds agentic AI software for intellectual property, starting with patent litigation. Whether challenging or enforcing a patent, leading IP law firms and in-house IP teams use Stilta for source-backed, auditable analysis.
+
+Innovation drives the world's most important breakthroughs, but the tools that protect it haven't kept pace. Patent attorneys do high-stakes work with a process still built on manual document review and disconnected point solutions. Generative AI helps with drafting, but it doesn't deliver the trust and transparency that legal-grade work demands - no sources, no traceability, no audit trail. Stilta takes a different approach. We use agentic AI to run search and analysis at a scale manual methods can't match, with every output source-backed, referenced, and auditable. Until recently, this wasn't technically possible.
+
+We're four engineers from McKinsey/QuantumBlack who built and deployed AI systems at some of the world's largest organizations. With Stilta, we're equipping the people who protect the world's most valuable ideas with tools that match the stakes.",2.0,Agent Building Platforms
+Supafax,Winter 2026,AI assistant for your email and calendar,https://supafax.com,supafax,B2B; Productivity,B2B; Productivity; Calendar; Email; AI Assistant,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,Supafax is an AI agent that lives in your inbox and proactively manages your email and calendar. ,5.0,Other / Uncategorized
+Syntropy,Winter 2026,The agentic coding app for complex tasks.,https://syntropy.io,syntropy,B2B; Productivity,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Syntropy is an autonomous coding agent built for complex long-horizon tasks, that turns a feature description into a fully tested implementation. Instead of babysitting a terminal for hours writing prompts and managing context, just describe what you want, go out for lunch, and come back to a production-ready PR. Syntropy joins your Slack to send you updates, and also supports custom MCP integrations.",5.0,Agent Infrastructure
+Tepali,Winter 2026,AI-native operating system for aesthetics & wellness,https://tepali.com,tepali,B2B,,2,United States of America; America / Canada,"New York City, NY, USA",Active,Early,"Tepali is the AI-native operating system for medspas. We replace fragmented software and manual work with a single system of record powered by AI agents that handle front desk, patient documentation, and lead conversion.",5.0,AI-Native Vertical Software
+Terminal Use,Winter 2026,Vercel for background agents,https://www.terminaluse.com/,terminal-use,B2B; Infrastructure,,4,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Terminal Use is an orchestration platform for background agents. Purpose-built for agents that use filesystems. Our platform is CLI-first, making it easy for your coding agents to experiment and continuously improve your deployed agents.",2.0,Agent Building Platforms
+Unisson,Winter 2026,AI agents that automate B2B software implementation,https://www.unisson.ai,unisson,B2B; Productivity,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Unisson is building trusted AI subject-matter experts for teams that are responsible for customer deployments (technical customer success, implementation, sales engineering). Within 20 minutes, our agents learn to use any product and can be used by teams in Slack, text, or email. Our agents gather requirements and context from existing tools enabling them to handle complex tasks like customer health audits, onboarding, product administration, and custom integrations. 
+
+With Unisson, customer-facing teams have 24/7 access to an AI SME, allowing them to scale and save thousands of hours. ",4.0,Vertical Agent Solutions
+VOYGR,Winter 2026,Real-world place intelligence for AI apps and agents,https://voygr.tech,voygr,B2B,,,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"VOYGR is a better maps API every agent and AI app will need. Google says '4.2 stars, open till 10 – VOYGR knows the chef left, wait times doubled, and locals moved on. Our intelligent local search combines accurate place data with fresh web context – news, articles, and events. We expand beyond 10-15 map attributes into infinite, queryable place profiles, enabling agents to reason and act in the real world.
+
+Maps are no longer browsed – LLMs/agents use them to reason and act. 20M+ apps/websites, up to 40% of search queries, and 20% of LLM prompts need local context. 
+10-15 attributes per place are not enough for AI. Places change constantly - restaurants close, hours change, businesses move. LLMs struggle with semantic queries “Specialty coffee shops in SF with Wi-Fi, popular with YC founders”. Agents cannot reliably “parse half the internet” - they need real-world ontology
+
+We’re experienced builders in maps, search, and ML to solve this. Vlad knows this space inside and out – he worked on the Google Maps APIs GTM, plus firsthand customer experience from building in ridesharing and travel. Yarik has spent over a decade leading ML/search teams at Apple, Google, and Meta. 
+
+Google Places alone is a $XXB/Yr monopoly. Agents turn it into a transactional layer opportunity for local commerce and ads.",2.0,Agent Infrastructure
+Vector Legal,Winter 2026,A premier AI-native law firm & legal operating system for Startups.,https://vectorlegal.com,vector-legal,B2B; Legal,,5,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"A modern solution for Startup legal.
+
+Vector combines premier lawyers/paralegals (averaging 10+ years of Big Law experience) + custom-built AI, so our clients get world class startup legal service at a fraction of Big Law rates. See our client testimonials - https://www.vectorlegal.com/testimonials.
+
+Services: fundraise & priced rounds | customer contracts | international flips | complex formations | grow your team | agentic data rooms | e-signatures | cap table management | legal health checks | mergers & acquisitions | co-founder separations | dissolutions.",3.0,AI-Native Vertical Software
+Vela,Winter 2026,AI Agents For Complex Scheduling Coordination,https://tryvela.ai,vela,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"We are building Vela, the AI scheduling assistant for the most complex interactions. Everyone assumes scheduling is a calendaring problem. It's not. It's a human nuance problem: knowing who to prioritize, how hard to push, and which dynamics to navigate. Vela understands these nuances, and every interaction deepens that understanding.
+
+Instead of manually calling, texting, and emailing hundreds of candidates across spreadsheets, today teams connect their system of record to Vela and it handles outreach, scheduling, and confirmation automatically with the nuances of industries and teams built in.
+
+Gobhanu and Saatvik are brothers who scaled a microfinance bank to 77 countries as kids. We previously built at AWS ML + SuperCompute and BCG AI.",4.0,Other / Uncategorized
+Wideframe,Winter 2026,AI coworker for video editors to ship more video faster,https://wideframe.com,wideframe,B2B,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"Wideframe is an AI coworker for video editors. It automates the searching, labeling, organizing, and sequencing of footage so editors can ship videos faster.
+
+Why is this important? Well, it turns out that editors spend 3x more time preparing footage than actually editing.
+
+One agency said we will save their editors 10 hours per week. Another organized an entire documentary worth of footage in hours rather than weeks. He had 2,500+ videos, 500+ audio clips, across >2.5 TB of files and our agent handled them effortlessly.
+
+Users link footage to Wideframe and then our Agent acts like an Assistant Editor to handle work like searching, labeling, organizing, and sequencing footage. Wideframe works with footage across local filesystems and cloud providers. We also supports Adobe Premiere Pro (.prproj) roundtrip. Our robust integrations are important so that Wideframe can work with source footage all the way through to delivering Premiere Pro projects to editors.",2.0,Other / Uncategorized
+Zatanna,Winter 2026,Turning all software into agent-first APIs,https://www.zatanna.ai/,zatanna,"B2B; Engineering, Product and Design",,3,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,,2.0,Other / Uncategorized
+o11,Winter 2026,Bespoke AI For Financial Firms,https://o11.ai,o11,B2B; Finance and Accounting,,2,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,"o11 builds bespoke AI software for financial services firms. Every firm works differently: different deal processes, data rooms, CRMs, market data tools, Excel models, slide templates, IC memos, reporting workflows, and approval steps. The edge is not making a generic deck or model faster with ChatGPT. It is turning your firm’s historical knowledge, judgment, templates, data, and execution style into repeatable software.
+
+We study how your firm actually works, then deploy custom AI agents and workflow tools across the systems your teams already use. That can include tailored Excel, PowerPoint, Word, and Outlook plugins; data room integrations; DealCloud, Salesforce, and market-data integrations; diligence automation; model and deck generation; reporting workflows; and firm-specific tools built around your process.",4.0,Agent Building Platforms
+Rote,Winter 2027,AI-native insurance department for auto body shops,https://tryrote.com/,rote,B2B; Operations,B2B; Workflow Automation; Insurance,0,United States of America; America / Canada,"San Francisco, CA, USA",Active,Early,Rote handles the entire negotiation lifecycle between shops and insurance companies to help them recover thousands of dollars in denied claims. Shops today lose millions per year because they lack the resources to negotiate with insurance companies that undervalue repair costs. Rote's agents recover denied revenue by taking shop estimates and referencing technical repair data to autonomously file and defend shop claims.,4.0,Agent Infrastructure
